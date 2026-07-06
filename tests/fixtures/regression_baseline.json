@@ -1,0 +1,58 @@
+{
+  "schema": "provas_ai.regression_baseline.v1",
+  "policy": "A regression fails when a metric marked min is lower than baseline or a metric marked max is higher than baseline.",
+  "fixtures": {
+    "UNICAMP": {
+      "run_dir": "saida/ui_pdf/UNICAMP_2026_F1_PROVA_1783271139782_591c62a8",
+      "metrics": {
+        "extracted_blocks": {"value": 311, "direction": "min"},
+        "review_questions": {"value": 98, "direction": "min"},
+        "rejected_questions": {"value": 254, "direction": "max"},
+        "needs_review": {"value": 85, "direction": "max"},
+        "critical_blocks": {"value": 45, "direction": "max"},
+        "out_of_template": {"value": 41, "direction": "max"},
+        "missing_answer": {"value": 39, "direction": "max"},
+        "missing_difficulty": {"value": 39, "direction": "max"},
+        "incomplete_alternatives": {"value": 26, "direction": "max"},
+        "with_image": {"value": 44, "direction": "min"},
+        "blocked_assets": {"value": 64, "direction": "max"}
+      }
+    },
+    "ENEM": {
+      "run_dir": "saida/ui_pdf/ENEM_INEP_2021_PV_REAPLICACAO_PPL_D2_CD8_1783107967832_5705b5fb",
+      "metrics": {
+        "extracted_blocks": {"value": 144, "direction": "min"},
+        "review_questions": {"value": 0, "direction": "min"},
+        "rejected_questions": {"value": 144, "direction": "max"},
+        "needs_review": {"value": 0, "direction": "max"},
+        "critical_blocks": {"value": 0, "direction": "max"},
+        "with_image": {"value": 0, "direction": "min"},
+        "blocked_assets": {"value": 67, "direction": "max"}
+      }
+    },
+    "FUVEST": {
+      "run_dir": "saida/ui_pdf/FUVEST_1990_PROVA_PRIMEIRA_FASE_1783109226818_6103d07a",
+      "metrics": {
+        "extracted_blocks": {"value": 14, "direction": "min"},
+        "review_questions": {"value": 8, "direction": "min"},
+        "rejected_questions": {"value": 6, "direction": "max"},
+        "needs_review": {"value": 23, "direction": "max"},
+        "critical_blocks": {"value": 0, "direction": "max"},
+        "with_image": {"value": 2, "direction": "min"},
+        "blocked_assets": {"value": 16, "direction": "max"}
+      }
+    },
+    "UERJ": {
+      "run_dir": "saida/ui_pdf/UERJ_2025_PROVA_1_EXAME_QUALIFICACAO_1783126707688_49161365",
+      "metrics": {
+        "extracted_blocks": {"value": 339, "direction": "min"},
+        "review_questions": {"value": 67, "direction": "min"},
+        "rejected_questions": {"value": 272, "direction": "max"},
+        "needs_review": {"value": 72, "direction": "max"},
+        "critical_blocks": {"value": 40, "direction": "max"},
+        "with_image": {"value": 14, "direction": "min"},
+        "blocked_assets": {"value": 24, "direction": "max"}
+      }
+    }
+  }
+}

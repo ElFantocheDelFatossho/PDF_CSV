@@ -1,0 +1,958 @@
+{
+  "banca": "UNICAMP",
+  "aliases": [],
+  "status": "treinado_manual",
+  "questionMarkers": [
+    "Codigos extraidos nesta prova: UNCP2026-F1-Q01, UNCP2026-F1-Q02, UNCP2026-F1-Q03, UNCP2026-F1-Q04, UNCP2026-F1-Q05, UNCP2026-F1-Q06, UNCP2026-F1-Q07, UNCP2026-F1-Q10, UNCP2026-F1-Q11, UNCP2026-F1-Q12.",
+    "Questoes detectadas nas paginas 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14.",
+    "Codigos extraidos nesta prova: UNCP2026-F1-Q01, UNCP2026-F1-Q02, UNCP2026-F1-Q03.",
+    "Questoes detectadas nas paginas 1.",
+    "Codigos extraidos nesta prova: UNCP2026-F1-Q01, UNCP2026-F1-Q02, UNCP2026-F1-Q03, UNCP2026-F1-Q04, UNCP2026-F1-Q05, UNCP2026-F1-Q06, UNCP2026-F1-Q07, UNCP2026-F1-Q09, UNCP2026-F1-Q10, UNCP2026-F1-Q11.",
+    "Questoes detectadas nas paginas 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15.",
+    "Codigos extraidos nesta prova: UNCP2026-F1-Q01, UNCP2026-F1-Q02, UNCP2026-F1-Q03, UNCP2026-F1-Q04, UNCP2026-F1-Q05, UNCP2026-F1-Q06, UNCP2026-F1-Q07, UNCP2026-F1-Q08, UNCP2026-F1-Q09, UNCP2026-F1-Q10.",
+    "Questoes detectadas nas paginas 3, 5, 4, 22, 9, 12, 16, 25, 13, 14, 6, 15.",
+    "Codigos extraidos nesta prova: UNCP2026-F1-Q01-DUP01, UNCP2026-F1-Q01-DUP02, UNCP2026-F1-Q02-DUP01, UNCP2026-F1-Q02-DUP02, UNCP2026-F1-Q03-DUP01, UNCP2026-F1-Q03-DUP02, UNCP2026-F1-Q04-DUP01, UNCP2026-F1-Q04-DUP02, UNCP2026-F1-Q05, UNCP2026-F1-Q06.",
+    "Questoes detectadas nas paginas 3, 5, 4, 9, 6, 7, 8, 10, 11, 13, 12, 14."
+  ],
+  "alternativeMarkers": [
+    "A prova usa alternativas A-D em pelo menos parte das questoes objetivas."
+  ],
+  "textBaseRules": [
+    "43 questao(oes) possuem texto-base/texto complementar; manter esse bloco junto da questao.",
+    "2 questao(oes) possuem texto-base/texto complementar; manter esse bloco junto da questao.",
+    "55 questao(oes) possuem texto-base/texto complementar; manter esse bloco junto da questao.",
+    "59 questao(oes) possuem texto-base/texto complementar; manter esse bloco junto da questao.",
+    "54 questao(oes) possuem texto-base/texto complementar; manter esse bloco junto da questao."
+  ],
+  "statementRules": [
+    "Nesse processo de fabricação, após o fluxo contínuo de produ",
+    "ção ser iniciado, é necessário adicionar para sua manutenção  exemplo"
+  ],
+  "imageRules": [
+    "22 questao(oes) foram detectadas com imagem.",
+    "Se uma questao tiver mais de uma imagem, agrupar tudo em uma unica imagem antes do Cloudinary.",
+    "Ignorar logos, cabecalhos, rodapes e marcas repetidas da prova.",
+    "21 questao(oes) foram detectadas com imagem.",
+    "24 questao(oes) foram detectadas com imagem.",
+    "19 questao(oes) foram detectadas com imagem.",
+    "31 questao(oes) foram detectadas com imagem.",
+    "28 questao(oes) foram detectadas com imagem."
+  ],
+  "layoutRules": [
+    "34 asset(s) ficaram sem dono seguro; exigir revisao antes de associar a questao.",
+    "Nao misturar imagem, texto-base ou alternativas de questoes vizinhas.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q01 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 37.91 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+    "7 asset(s) ficaram sem dono seguro; exigir revisao antes de associar a questao.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q01 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 41.74 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q10 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 31.19 pt na horizontal e 63.85 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q17 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 123.86 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q21 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 2.4 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q71 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 108.44 pt na horizontal e 49.92 pt na vertical antes de fechar o asset.",
+    "16 asset(s) ficaram sem dono seguro; exigir revisao antes de associar a questao.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q01 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 35.51 pt na horizontal e 12.48 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q05 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 4.32 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q10 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 27.93 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q16 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 14.4 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q17 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 126.26 pt na vertical antes de fechar o asset.",
+    "26 asset(s) ficaram sem dono seguro; exigir revisao antes de associar a questao.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q01 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 40.35 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q05 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 2.34 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q10 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 6.43 pt na horizontal e 26 pt na vertical antes de fechar o asset.",
+    "6 asset(s) ficaram sem dono seguro; exigir revisao antes de associar a questao.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q01 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 35.16 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q02 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 4.99 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q10 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 27.35 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q17 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 113.88 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q20 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 13.27 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q42 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 6.76 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q50 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 75.46 pt na horizontal e 20.96 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q70 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 6.99 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UNCP2026-F1-Q71 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 103.89 pt na horizontal e 67.32 pt na vertical antes de fechar o asset.",
+    "4 asset(s) ficaram sem dono seguro; exigir revisao antes de associar a questao."
+  ],
+  "examples": [
+    "PDF UNICAMP_2026_F1_PROVA.pdf: banca revisada como UNICAMP; 57 questoes detectadas; 22 com imagem; 34 imagens sem dono seguro; amostras UNCP2026-F1-Q01, UNCP2026-F1-Q02, UNCP2026-F1-Q03, UNCP2026-F1-Q04, UNCP2026-F1-Q05, UNCP2026-F1-Q06, UNCP2026-F1-Q07, UNCP2026-F1-Q10, UNCP2026-F1-Q11, UNCP2026-F1-Q12",
+    "PDF UNICAMP_2026_F1_PROVA.pdf: banca revisada como UNICAMP; 3 questoes detectadas; 7 imagens sem dono seguro; amostras UNCP2026-F1-Q01, UNCP2026-F1-Q02, UNCP2026-F1-Q03",
+    "PDF UNICAMP_2026_F1_PROVA.pdf: banca revisada como UNICAMP; 57 questoes detectadas; 21 com imagem; 34 imagens sem dono seguro; amostras UNCP2026-F1-Q01, UNCP2026-F1-Q02, UNCP2026-F1-Q03, UNCP2026-F1-Q04, UNCP2026-F1-Q05, UNCP2026-F1-Q06, UNCP2026-F1-Q07, UNCP2026-F1-Q10, UNCP2026-F1-Q11, UNCP2026-F1-Q12",
+    "PDF UNICAMP_2026_F1_PROVA.pdf: banca revisada como UNICAMP; 57 questoes detectadas; 20 com imagem; 31 imagens sem dono seguro; amostras UNCP2026-F1-Q01, UNCP2026-F1-Q02, UNCP2026-F1-Q03, UNCP2026-F1-Q04, UNCP2026-F1-Q05, UNCP2026-F1-Q06, UNCP2026-F1-Q07, UNCP2026-F1-Q10, UNCP2026-F1-Q11, UNCP2026-F1-Q12",
+    "PDF UNICAMP_2026_F1_PROVA.pdf: banca revisada como UNICAMP; 66 questoes detectadas; 24 com imagem; 16 imagens sem dono seguro; amostras UNCP2026-F1-Q01, UNCP2026-F1-Q02, UNCP2026-F1-Q03, UNCP2026-F1-Q04, UNCP2026-F1-Q05, UNCP2026-F1-Q06, UNCP2026-F1-Q07, UNCP2026-F1-Q10, UNCP2026-F1-Q11, UNCP2026-F1-Q12",
+    "PDF UNICAMP_2026_F1_PROVA.pdf: banca revisada como UNICAMP; 57 questoes detectadas; 19 com imagem; 26 imagens sem dono seguro; amostras UNCP2026-F1-Q01, UNCP2026-F1-Q02, UNCP2026-F1-Q03, UNCP2026-F1-Q04, UNCP2026-F1-Q05, UNCP2026-F1-Q06, UNCP2026-F1-Q07, UNCP2026-F1-Q10, UNCP2026-F1-Q11, UNCP2026-F1-Q12",
+    "PDF UNICAMP_2026_F1_PROVA.pdf: banca revisada como UNICAMP; 98 questoes detectadas; 31 com imagem; 6 imagens sem dono seguro; amostras UNCP2026-F1-Q01, UNCP2026-F1-Q01, UNCP2026-F1-Q02, UNCP2026-F1-Q02, UNCP2026-F1-Q03, UNCP2026-F1-Q03, UNCP2026-F1-Q04, UNCP2026-F1-Q04, UNCP2026-F1-Q04, UNCP2026-F1-Q05",
+    "PDF UNICAMP_2026_F1_PROVA.pdf: banca revisada como UNICAMP; 98 questoes detectadas; 44 com imagem; amostras UNCP2026-F1-Q01, UNCP2026-F1-Q01, UNCP2026-F1-Q02, UNCP2026-F1-Q02, UNCP2026-F1-Q03, UNCP2026-F1-Q03, UNCP2026-F1-Q04, UNCP2026-F1-Q04, UNCP2026-F1-Q04, UNCP2026-F1-Q05",
+    "PDF UNICAMP_2026_F1_PROVA.pdf: banca revisada como UNICAMP; 78 questoes detectadas; 28 com imagem; 4 imagens sem dono seguro; amostras UNCP2026-F1-Q01-DUP01, UNCP2026-F1-Q01-DUP02, UNCP2026-F1-Q02-DUP01, UNCP2026-F1-Q02-DUP02, UNCP2026-F1-Q03-DUP01, UNCP2026-F1-Q03-DUP02, UNCP2026-F1-Q04-DUP01, UNCP2026-F1-Q04-DUP02, UNCP2026-F1-Q05, UNCP2026-F1-Q06"
+  ],
+  "learnedInsights": [
+    "Aprendi 57 questao(oes) para UNICAMP.",
+    "Detectei 22 questao(oes) com imagem.",
+    "Detectei 43 texto(s)-base para preservar junto das questoes.",
+    "34 imagem(ns) ficaram sem dono seguro e nao devem ser usadas por chute.",
+    "O aprendizado e opcional: revisar a banca nao bloqueia salvar ou baixar o CSV.",
+    "Aprendi 3 questao(oes) para UNICAMP.",
+    "Nao detectei imagem segura em questoes desta execucao.",
+    "Detectei 2 texto(s)-base para preservar junto das questoes.",
+    "7 imagem(ns) ficaram sem dono seguro e nao devem ser usadas por chute.",
+    "Detectei 21 questao(oes) com imagem.",
+    "Aprendi 66 questao(oes) para UNICAMP.",
+    "Detectei 24 questao(oes) com imagem.",
+    "Detectei 55 texto(s)-base para preservar junto das questoes.",
+    "16 imagem(ns) ficaram sem dono seguro e nao devem ser usadas por chute.",
+    "Detectei 19 questao(oes) com imagem.",
+    "26 imagem(ns) ficaram sem dono seguro e nao devem ser usadas por chute.",
+    "Aprendi 98 questao(oes) para UNICAMP.",
+    "Detectei 31 questao(oes) com imagem.",
+    "Detectei 59 texto(s)-base para preservar junto das questoes.",
+    "6 imagem(ns) ficaram sem dono seguro e nao devem ser usadas por chute.",
+    "Aprendi 78 questao(oes) para UNICAMP.",
+    "Detectei 28 questao(oes) com imagem.",
+    "Detectei 54 texto(s)-base para preservar junto das questoes.",
+    "4 imagem(ns) ficaram sem dono seguro e nao devem ser usadas por chute."
+  ],
+  "visualExamples": [
+    {
+      "id": "2c661b2b-fd81-424c-9cb8-7334454a563f",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q01 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "2c661b2b-fd81-424c-9cb8-7334454a563f.png",
+      "url": "/api/banca-patterns/UNICAMP/images/2c661b2b-fd81-424c-9cb8-7334454a563f.png",
+      "mimeType": "image/png",
+      "size": 330850,
+      "createdAt": "2026-07-04T01:56:28.042Z"
+    },
+    {
+      "id": "516ab1f0-a594-4c09-861d-5f0002cc6678",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q02 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "516ab1f0-a594-4c09-861d-5f0002cc6678.png",
+      "url": "/api/banca-patterns/UNICAMP/images/516ab1f0-a594-4c09-861d-5f0002cc6678.png",
+      "mimeType": "image/png",
+      "size": 520506,
+      "createdAt": "2026-07-04T01:56:28.046Z"
+    },
+    {
+      "id": "153faeef-58f1-4104-a6e4-159686832dc7",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q05 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "153faeef-58f1-4104-a6e4-159686832dc7.png",
+      "url": "/api/banca-patterns/UNICAMP/images/153faeef-58f1-4104-a6e4-159686832dc7.png",
+      "mimeType": "image/png",
+      "size": 28976,
+      "createdAt": "2026-07-04T01:56:28.050Z"
+    },
+    {
+      "id": "8bdfef55-fedb-456e-93f1-985184d8e15b",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q10 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "8bdfef55-fedb-456e-93f1-985184d8e15b.png",
+      "url": "/api/banca-patterns/UNICAMP/images/8bdfef55-fedb-456e-93f1-985184d8e15b.png",
+      "mimeType": "image/png",
+      "size": 19904,
+      "createdAt": "2026-07-04T01:56:28.052Z"
+    },
+    {
+      "id": "896c5ef7-044f-48dd-b436-efc213d59e83",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q17 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "896c5ef7-044f-48dd-b436-efc213d59e83.png",
+      "url": "/api/banca-patterns/UNICAMP/images/896c5ef7-044f-48dd-b436-efc213d59e83.png",
+      "mimeType": "image/png",
+      "size": 134117,
+      "createdAt": "2026-07-04T01:56:28.055Z"
+    },
+    {
+      "id": "818a81df-c64e-4ca5-ae64-3aca69372972",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q20 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "818a81df-c64e-4ca5-ae64-3aca69372972.png",
+      "url": "/api/banca-patterns/UNICAMP/images/818a81df-c64e-4ca5-ae64-3aca69372972.png",
+      "mimeType": "image/png",
+      "size": 160820,
+      "createdAt": "2026-07-04T01:56:28.058Z"
+    },
+    {
+      "id": "1b3fa850-3043-4a6f-9263-8a4c63e6d030",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q21 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "1b3fa850-3043-4a6f-9263-8a4c63e6d030.png",
+      "url": "/api/banca-patterns/UNICAMP/images/1b3fa850-3043-4a6f-9263-8a4c63e6d030.png",
+      "mimeType": "image/png",
+      "size": 135640,
+      "createdAt": "2026-07-04T01:56:28.061Z"
+    },
+    {
+      "id": "8e0710cb-f591-4abd-8701-e82d63c72680",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q22 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "8e0710cb-f591-4abd-8701-e82d63c72680.jpg",
+      "url": "/api/banca-patterns/UNICAMP/images/8e0710cb-f591-4abd-8701-e82d63c72680.jpg",
+      "mimeType": "image/jpeg",
+      "size": 533763,
+      "createdAt": "2026-07-04T01:56:28.064Z"
+    },
+    {
+      "id": "f26c09da-21d2-4122-b474-0e7ab7f9dca6",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q03 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "f26c09da-21d2-4122-b474-0e7ab7f9dca6.png",
+      "url": "/api/banca-patterns/UNICAMP/images/f26c09da-21d2-4122-b474-0e7ab7f9dca6.png",
+      "mimeType": "image/png",
+      "size": 201295,
+      "createdAt": "2026-07-05T17:35:14.721Z"
+    },
+    {
+      "id": "00352956-cdcf-42dc-bbb3-c692249b3cc2",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q04 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "00352956-cdcf-42dc-bbb3-c692249b3cc2.png",
+      "url": "/api/banca-patterns/UNICAMP/images/00352956-cdcf-42dc-bbb3-c692249b3cc2.png",
+      "mimeType": "image/png",
+      "size": 36351,
+      "createdAt": "2026-07-05T17:35:14.732Z"
+    },
+    {
+      "id": "d08eae51-0ffd-42e2-8093-cb58b13f8ebc",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q14 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "d08eae51-0ffd-42e2-8093-cb58b13f8ebc.png",
+      "url": "/api/banca-patterns/UNICAMP/images/d08eae51-0ffd-42e2-8093-cb58b13f8ebc.png",
+      "mimeType": "image/png",
+      "size": 843303,
+      "createdAt": "2026-07-05T17:35:14.742Z"
+    },
+    {
+      "id": "3bc1a83d-f947-4fce-a427-74ab9f08b28e",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q16 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "3bc1a83d-f947-4fce-a427-74ab9f08b28e.png",
+      "url": "/api/banca-patterns/UNICAMP/images/3bc1a83d-f947-4fce-a427-74ab9f08b28e.png",
+      "mimeType": "image/png",
+      "size": 92180,
+      "createdAt": "2026-07-05T17:35:14.753Z"
+    },
+    {
+      "id": "33e122db-94c0-4d43-af14-6c5207130d0d",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q18 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "33e122db-94c0-4d43-af14-6c5207130d0d.png",
+      "url": "/api/banca-patterns/UNICAMP/images/33e122db-94c0-4d43-af14-6c5207130d0d.png",
+      "mimeType": "image/png",
+      "size": 263564,
+      "createdAt": "2026-07-05T17:35:14.763Z"
+    },
+    {
+      "id": "1260d7a1-011c-4b81-ad17-ca603d033ce1",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q19 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "1260d7a1-011c-4b81-ad17-ca603d033ce1.png",
+      "url": "/api/banca-patterns/UNICAMP/images/1260d7a1-011c-4b81-ad17-ca603d033ce1.png",
+      "mimeType": "image/png",
+      "size": 175754,
+      "createdAt": "2026-07-05T17:35:14.774Z"
+    },
+    {
+      "id": "3358d24c-7cc3-419a-b8e9-9dbf75161274",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q29 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "3358d24c-7cc3-419a-b8e9-9dbf75161274.png",
+      "url": "/api/banca-patterns/UNICAMP/images/3358d24c-7cc3-419a-b8e9-9dbf75161274.png",
+      "mimeType": "image/png",
+      "size": 153451,
+      "createdAt": "2026-07-05T17:35:14.785Z"
+    },
+    {
+      "id": "8c5e2c93-872d-4adc-b27e-0915fb250667",
+      "role": "imagem_cloudinary",
+      "label": "UNCP2026-F1-Q33 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "8c5e2c93-872d-4adc-b27e-0915fb250667.png",
+      "url": "/api/banca-patterns/UNICAMP/images/8c5e2c93-872d-4adc-b27e-0915fb250667.png",
+      "mimeType": "image/png",
+      "size": 555039,
+      "createdAt": "2026-07-05T17:35:14.795Z"
+    }
+  ],
+  "cropLearnings": [
+    {
+      "id": "2fc4d54e-8e2e-4fc1-9b0a-c583d4a4101e",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 3,
+      "assetId": "uncp2026_f1_q01:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q01",
+      "oldBbox": [
+        19.18,
+        101.89,
+        257.24,
+        461.08
+      ],
+      "newBbox": [
+        19.18,
+        101.89,
+        295.15,
+        461.08
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 0,
+      "deltaRight": 37.91,
+      "deltaBottom": 0,
+      "horizontalPadding": 37.91,
+      "verticalPadding": 0,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q01 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 37.91 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-04T01:20:20.546Z"
+    },
+    {
+      "id": "f066c526-1846-4d15-b388-a3e88e1d4091",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 3,
+      "assetId": "uncp2026_f1_q01:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q01",
+      "oldBbox": [
+        19.18,
+        101.89,
+        257.24,
+        461.58
+      ],
+      "newBbox": [
+        19.18,
+        101.89,
+        298.98,
+        461.58
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 0,
+      "deltaRight": 41.74,
+      "deltaBottom": 0,
+      "horizontalPadding": 41.74,
+      "verticalPadding": 0,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q01 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 41.74 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-04T01:42:26.883Z"
+    },
+    {
+      "id": "015dadf1-7163-430b-a059-4520cc16aa95",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 5,
+      "assetId": "uncp2026_f1_q10:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q10",
+      "oldBbox": [
+        296.98,
+        429.36,
+        525.68,
+        694.99
+      ],
+      "newBbox": [
+        328.17,
+        365.51,
+        556.87,
+        516.4
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 63.85,
+      "deltaRight": 31.19,
+      "deltaBottom": 0,
+      "horizontalPadding": 31.19,
+      "verticalPadding": 63.85,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q10 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 31.19 pt na horizontal e 63.85 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-04T01:46:56.654Z"
+    },
+    {
+      "id": "a79e3221-ddfd-4200-9d66-7be2e3665f13",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 7,
+      "assetId": "unicamp_2026_f1_prova:p7:img2",
+      "codigoQuestao": "UNCP2026-F1-Q17",
+      "oldBbox": [
+        306.14,
+        164.95,
+        566.93,
+        461.48
+      ],
+      "newBbox": [
+        306.14,
+        164.95,
+        566.93,
+        585.34
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 0,
+      "deltaRight": 0,
+      "deltaBottom": 123.86,
+      "horizontalPadding": 0,
+      "verticalPadding": 123.86,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q17 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 123.86 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-04T01:47:15.748Z"
+    },
+    {
+      "id": "24c475f2-a384-4c94-8287-003006465650",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 9,
+      "assetId": "unicamp_2026_f1_prova:p9:img2",
+      "codigoQuestao": "UNCP2026-F1-Q21",
+      "oldBbox": [
+        308.98,
+        130.29,
+        564.09,
+        564.94
+      ],
+      "newBbox": [
+        306.58,
+        130.29,
+        564.09,
+        564.94
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 2.4,
+      "deltaTop": 0,
+      "deltaRight": 0,
+      "deltaBottom": 0,
+      "horizontalPadding": 2.4,
+      "verticalPadding": 0,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q21 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 2.4 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-04T01:48:00.480Z"
+    },
+    {
+      "id": "6d75bdb3-5584-4469-8187-2b3a5ffe078f",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 26,
+      "assetId": "unicamp_2026_f1_prova:p26:formula1",
+      "codigoQuestao": "UNCP2026-F1-Q71",
+      "oldBbox": [
+        132.54,
+        635.59,
+        185.07,
+        649.9
+      ],
+      "newBbox": [
+        32.26,
+        619.27,
+        293.51,
+        699.82
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 100.28,
+      "deltaTop": 16.32,
+      "deltaRight": 108.44,
+      "deltaBottom": 49.92,
+      "horizontalPadding": 108.44,
+      "verticalPadding": 49.92,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q71 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 108.44 pt na horizontal e 49.92 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-04T01:52:11.621Z"
+    },
+    {
+      "id": "a505c579-7dca-4f41-8317-548d8f6a1b53",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 3,
+      "assetId": "uncp2026_f1_q01:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q01",
+      "oldBbox": [
+        19.18,
+        101.89,
+        257.24,
+        461.58
+      ],
+      "newBbox": [
+        19.18,
+        89.41,
+        292.75,
+        446.22
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 12.48,
+      "deltaRight": 35.51,
+      "deltaBottom": 0,
+      "horizontalPadding": 35.51,
+      "verticalPadding": 12.48,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q01 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 35.51 pt na horizontal e 12.48 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T16:04:21.774Z"
+    },
+    {
+      "id": "b0875a38-6d93-47ec-ac21-30fde6b813aa",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 4,
+      "assetId": "uncp2026_f1_q05:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q05",
+      "oldBbox": [
+        0,
+        24.07,
+        370.65,
+        643.55
+      ],
+      "newBbox": [
+        28.79,
+        411.67,
+        290.77,
+        647.87
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 0,
+      "deltaRight": 0,
+      "deltaBottom": 4.32,
+      "horizontalPadding": 0,
+      "verticalPadding": 4.32,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q05 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 4.32 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T16:06:31.917Z"
+    },
+    {
+      "id": "b81675d1-8f8b-48c1-aa35-e351208ee090",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 5,
+      "assetId": "uncp2026_f1_q10:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q10",
+      "oldBbox": [
+        296.98,
+        394,
+        561.04,
+        694.99
+      ],
+      "newBbox": [
+        332.99,
+        366.07,
+        535.95,
+        514.89
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 27.93,
+      "deltaRight": 0,
+      "deltaBottom": 0,
+      "horizontalPadding": 0,
+      "verticalPadding": 27.93,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q10 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 27.93 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T16:06:57.613Z"
+    },
+    {
+      "id": "0dfd8c5c-802d-4c88-ac01-ef1f763657f1",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 7,
+      "assetId": "unicamp_2026_f1_prova:p7:img1",
+      "codigoQuestao": "UNCP2026-F1-Q16",
+      "oldBbox": [
+        33.89,
+        412.72,
+        283.59,
+        572.95
+      ],
+      "newBbox": [
+        33.89,
+        398.32,
+        283.59,
+        583.03
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 14.4,
+      "deltaRight": 0,
+      "deltaBottom": 10.08,
+      "horizontalPadding": 0,
+      "verticalPadding": 14.4,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q16 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 14.4 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T16:07:15.507Z"
+    },
+    {
+      "id": "ba322ee2-5117-424f-ab41-d9ea0c0d054b",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 7,
+      "assetId": "unicamp_2026_f1_prova:p7:img2",
+      "codigoQuestao": "UNCP2026-F1-Q17",
+      "oldBbox": [
+        306.14,
+        164.95,
+        566.93,
+        461.48
+      ],
+      "newBbox": [
+        306.14,
+        164.95,
+        566.93,
+        587.74
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 0,
+      "deltaRight": 0,
+      "deltaBottom": 126.26,
+      "horizontalPadding": 0,
+      "verticalPadding": 126.26,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q17 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 126.26 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T16:07:30.860Z"
+    },
+    {
+      "id": "3b7cbb8e-5d2c-498b-a33f-4228e0b7503a",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 3,
+      "assetId": "uncp2026_f1_q01:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q01",
+      "oldBbox": [
+        19.18,
+        101.89,
+        257.24,
+        461.58
+      ],
+      "newBbox": [
+        19.18,
+        101.89,
+        297.59,
+        461.58
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 0,
+      "deltaRight": 40.35,
+      "deltaBottom": 0,
+      "horizontalPadding": 40.35,
+      "verticalPadding": 0,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q01 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 40.35 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T16:47:53.577Z"
+    },
+    {
+      "id": "fb3c3e80-8584-470d-af25-796e628c4b72",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 4,
+      "assetId": "uncp2026_f1_q05:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q05",
+      "oldBbox": [
+        0,
+        24.07,
+        370.65,
+        643.55
+      ],
+      "newBbox": [
+        27.38,
+        410.67,
+        296.56,
+        645.89
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 0,
+      "deltaRight": 0,
+      "deltaBottom": 2.34,
+      "horizontalPadding": 0,
+      "verticalPadding": 2.34,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q05 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 2.34 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T16:49:12.174Z"
+    },
+    {
+      "id": "17a656ad-36ce-4ba0-96d0-72dbd3caf182",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 5,
+      "assetId": "uncp2026_f1_q10:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q10",
+      "oldBbox": [
+        296.98,
+        394,
+        561.04,
+        694.99
+      ],
+      "newBbox": [
+        321.34,
+        368,
+        567.47,
+        519.63
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 26,
+      "deltaRight": 6.43,
+      "deltaBottom": 0,
+      "horizontalPadding": 6.43,
+      "verticalPadding": 26,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q10 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 6.43 pt na horizontal e 26 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T16:49:45.724Z"
+    },
+    {
+      "id": "02f94939-5961-44e6-be8d-7ef3fd0f38b5",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 3,
+      "assetId": "uncp2026_f1_q01:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q01",
+      "oldBbox": [
+        19.18,
+        101.89,
+        257.24,
+        461.58
+      ],
+      "newBbox": [
+        19.18,
+        101.89,
+        292.4,
+        461.58
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 0,
+      "deltaRight": 35.16,
+      "deltaBottom": 0,
+      "horizontalPadding": 35.16,
+      "verticalPadding": 0,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q01 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 35.16 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T17:11:51.298Z"
+    },
+    {
+      "id": "c0cbe8ce-2c89-4502-bc98-1a98d2ae7c1b",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 3,
+      "assetId": "uncp2026_f1_q02:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q02",
+      "oldBbox": [
+        0,
+        118.16,
+        564.09,
+        643.44
+      ],
+      "newBbox": [
+        343.25,
+        113.17,
+        524.81,
+        381.84
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 4.99,
+      "deltaRight": 0,
+      "deltaBottom": 0,
+      "horizontalPadding": 0,
+      "verticalPadding": 4.99,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q02 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 4.99 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T17:12:20.941Z"
+    },
+    {
+      "id": "02ffc289-1f24-4120-9917-8b488aeb7337",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 5,
+      "assetId": "uncp2026_f1_q10:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q10",
+      "oldBbox": [
+        296.98,
+        394,
+        561.04,
+        694.99
+      ],
+      "newBbox": [
+        318.74,
+        366.65,
+        561.04,
+        518.95
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 27.35,
+      "deltaRight": 0,
+      "deltaBottom": 0,
+      "horizontalPadding": 0,
+      "verticalPadding": 27.35,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q10 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 27.35 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T17:15:10.675Z"
+    },
+    {
+      "id": "0e6311a0-1dcf-4ea9-80bc-71c39b03f31c",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 7,
+      "assetId": "unicamp_2026_f1_prova:p7:img2",
+      "codigoQuestao": "UNCP2026-F1-Q17",
+      "oldBbox": [
+        306.14,
+        164.95,
+        566.93,
+        461.48
+      ],
+      "newBbox": [
+        306.14,
+        164.95,
+        566.93,
+        575.36
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 0,
+      "deltaRight": 0,
+      "deltaBottom": 113.88,
+      "horizontalPadding": 0,
+      "verticalPadding": 113.88,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q17 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 113.88 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T17:23:16.213Z"
+    },
+    {
+      "id": "f98b6dd5-6bbc-4ff0-8bd7-0b2038e05f88",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 9,
+      "assetId": "unicamp_2026_f1_prova:p9:img1",
+      "codigoQuestao": "UNCP2026-F1-Q20",
+      "oldBbox": [
+        31.03,
+        151.73,
+        286.3,
+        455.57
+      ],
+      "newBbox": [
+        31.03,
+        138.46,
+        286.3,
+        455.57
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 13.27,
+      "deltaRight": 0,
+      "deltaBottom": 0,
+      "horizontalPadding": 0,
+      "verticalPadding": 13.27,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q20 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 13.27 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T17:24:25.778Z"
+    },
+    {
+      "id": "1b496464-605e-46ae-91a1-7012fbad8ee9",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 17,
+      "assetId": "unicamp_2026_f1_prova:p17:layout1",
+      "codigoQuestao": "UNCP2026-F1-Q42",
+      "oldBbox": [
+        3.85,
+        401.52,
+        582.46,
+        640.6
+      ],
+      "newBbox": [
+        25.15,
+        430.77,
+        289.95,
+        647.36
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 0,
+      "deltaRight": 0,
+      "deltaBottom": 6.76,
+      "horizontalPadding": 0,
+      "verticalPadding": 6.76,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q42 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 6.76 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T17:30:08.006Z"
+    },
+    {
+      "id": "f550df02-cd86-4dbf-aa6f-986d8cade0f9",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 19,
+      "assetId": "uncp2026_f1_q50:imagem_unica",
+      "codigoQuestao": "UNCP2026-F1-Q50",
+      "oldBbox": [
+        19.18,
+        410.35,
+        205.67,
+        690.65
+      ],
+      "newBbox": [
+        19.18,
+        431.31,
+        281.13,
+        711.61
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 0,
+      "deltaTop": 0,
+      "deltaRight": 75.46,
+      "deltaBottom": 20.96,
+      "horizontalPadding": 75.46,
+      "verticalPadding": 20.96,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q50 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 75.46 pt na horizontal e 20.96 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T17:31:39.235Z"
+    },
+    {
+      "id": "34f79b43-79e6-40dc-9feb-6583da59bcaf",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 26,
+      "assetId": "unicamp_2026_f1_prova:p26:layout1",
+      "codigoQuestao": "UNCP2026-F1-Q70",
+      "oldBbox": [
+        38.75,
+        113.97,
+        295.63,
+        330.65
+      ],
+      "newBbox": [
+        31.76,
+        146.11,
+        295.63,
+        308.99
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 6.99,
+      "deltaTop": 0,
+      "deltaRight": 0,
+      "deltaBottom": 0,
+      "horizontalPadding": 6.99,
+      "verticalPadding": 0,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q70 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 6.99 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T17:33:25.080Z"
+    },
+    {
+      "id": "bddadf7c-c2d8-4f55-becf-7b9031b99d38",
+      "sourcePdf": "UNICAMP_2026_F1_PROVA.pdf",
+      "page": 26,
+      "assetId": "unicamp_2026_f1_prova:p26:formula1",
+      "codigoQuestao": "UNCP2026-F1-Q71",
+      "oldBbox": [
+        132.54,
+        635.59,
+        185.07,
+        649.9
+      ],
+      "newBbox": [
+        28.65,
+        614.52,
+        285.06,
+        717.22
+      ],
+      "pageWidth": 595.28,
+      "pageHeight": 841.89,
+      "deltaLeft": 103.89,
+      "deltaTop": 21.07,
+      "deltaRight": 99.99,
+      "deltaBottom": 67.32,
+      "horizontalPadding": 103.89,
+      "verticalPadding": 67.32,
+      "layoutRule": "Aprendido por recorte manual em UNCP2026-F1-Q71 (UNICAMP_2026_F1_PROVA.pdf): ao detectar visual da questao, expandir a busca do crop em ate 103.89 pt na horizontal e 67.32 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-05T17:33:36.983Z"
+    }
+  ],
+  "updatedAt": "2026-07-06T02:18:11.443Z"
+}

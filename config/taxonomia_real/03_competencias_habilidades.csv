@@ -1,0 +1,121 @@
+﻿ordem;categoria;competencia;habilidade
+1;Ciências da Natureza;Competência 1;H1
+2;Ciências da Natureza;Competência 1;H2
+3;Ciências da Natureza;Competência 1;H3
+4;Ciências da Natureza;Competência 1;H4
+5;Ciências da Natureza;Competência 2;H5
+6;Ciências da Natureza;Competência 2;H6
+7;Ciências da Natureza;Competência 2;H7
+8;Ciências da Natureza;Competência 3;H10
+9;Ciências da Natureza;Competência 3;H11
+10;Ciências da Natureza;Competência 3;H12
+11;Ciências da Natureza;Competência 3;H8
+12;Ciências da Natureza;Competência 3;H9
+13;Ciências da Natureza;Competência 4;H13
+14;Ciências da Natureza;Competência 4;H14
+15;Ciências da Natureza;Competência 4;H15
+16;Ciências da Natureza;Competência 4;H16
+17;Ciências da Natureza;Competência 5;H17
+18;Ciências da Natureza;Competência 5;H18
+19;Ciências da Natureza;Competência 5;H19
+20;Ciências da Natureza;Competência 6;H20
+21;Ciências da Natureza;Competência 6;H21
+22;Ciências da Natureza;Competência 6;H22
+23;Ciências da Natureza;Competência 6;H23
+24;Ciências da Natureza;Competência 7;H24
+25;Ciências da Natureza;Competência 7;H25
+26;Ciências da Natureza;Competência 7;H26
+27;Ciências da Natureza;Competência 7;H27
+28;Ciências da Natureza;Competência 8;H28
+29;Ciências da Natureza;Competência 8;H29
+30;Ciências da Natureza;Competência 8;H30
+31;Ciências Humanas;Competência 1;H1
+32;Ciências Humanas;Competência 1;H2
+33;Ciências Humanas;Competência 1;H3
+34;Ciências Humanas;Competência 1;H4
+35;Ciências Humanas;Competência 1;H5
+36;Ciências Humanas;Competência 2;H10
+37;Ciências Humanas;Competência 2;H6
+38;Ciências Humanas;Competência 2;H7
+39;Ciências Humanas;Competência 2;H8
+40;Ciências Humanas;Competência 2;H9
+41;Ciências Humanas;Competência 3;H11
+42;Ciências Humanas;Competência 3;H12
+43;Ciências Humanas;Competência 3;H13
+44;Ciências Humanas;Competência 3;H14
+45;Ciências Humanas;Competência 3;H15
+46;Ciências Humanas;Competência 4;H16
+47;Ciências Humanas;Competência 4;H17
+48;Ciências Humanas;Competência 4;H18
+49;Ciências Humanas;Competência 4;H19
+50;Ciências Humanas;Competência 4;H20
+51;Ciências Humanas;Competência 5;H21
+52;Ciências Humanas;Competência 5;H22
+53;Ciências Humanas;Competência 5;H23
+54;Ciências Humanas;Competência 5;H24
+55;Ciências Humanas;Competência 5;H25
+56;Ciências Humanas;Competência 6;H26
+57;Ciências Humanas;Competência 6;H27
+58;Ciências Humanas;Competência 6;H28
+59;Ciências Humanas;Competência 6;H29
+60;Ciências Humanas;Competência 6;H30
+61;Linguagens;Competência 1;H1
+62;Linguagens;Competência 1;H2
+63;Linguagens;Competência 1;H3
+64;Linguagens;Competência 1;H4
+65;Linguagens;Competência 2;H5
+66;Linguagens;Competência 2;H6
+67;Linguagens;Competência 2;H7
+68;Linguagens;Competência 2;H8
+69;Linguagens;Competência 3;H10
+70;Linguagens;Competência 3;H11
+71;Linguagens;Competência 3;H9
+72;Linguagens;Competência 4;H12
+73;Linguagens;Competência 4;H13
+74;Linguagens;Competência 4;H14
+75;Linguagens;Competência 5;H15
+76;Linguagens;Competência 5;H16
+77;Linguagens;Competência 5;H17
+78;Linguagens;Competência 6;H18
+79;Linguagens;Competência 6;H19
+80;Linguagens;Competência 6;H20
+81;Linguagens;Competência 7;H21
+82;Linguagens;Competência 7;H22
+83;Linguagens;Competência 7;H23
+84;Linguagens;Competência 7;H24
+85;Linguagens;Competência 8;H25
+86;Linguagens;Competência 8;H26
+87;Linguagens;Competência 8;H27
+88;Linguagens;Competência 9;H28
+89;Linguagens;Competência 9;H29
+90;Linguagens;Competência 9;H30
+91;Matemática;Competência 1;H1
+92;Matemática;Competência 1;H2
+93;Matemática;Competência 1;H3
+94;Matemática;Competência 1;H4
+95;Matemática;Competência 1;H5
+96;Matemática;Competência 2;H6
+97;Matemática;Competência 2;H7
+98;Matemática;Competência 2;H8
+99;Matemática;Competência 2;H9
+100;Matemática;Competência 3;H10
+101;Matemática;Competência 3;H11
+102;Matemática;Competência 3;H12
+103;Matemática;Competência 3;H13
+104;Matemática;Competência 3;H14
+105;Matemática;Competência 4;H15
+106;Matemática;Competência 4;H16
+107;Matemática;Competência 4;H17
+108;Matemática;Competência 4;H18
+109;Matemática;Competência 5;H19
+110;Matemática;Competência 5;H20
+111;Matemática;Competência 5;H21
+112;Matemática;Competência 5;H22
+113;Matemática;Competência 5;H23
+114;Matemática;Competência 6;H24
+115;Matemática;Competência 6;H25
+116;Matemática;Competência 6;H26
+117;Matemática;Competência 7;H27
+118;Matemática;Competência 7;H28
+119;Matemática;Competência 7;H29
+120;Matemática;Competência 7;H30

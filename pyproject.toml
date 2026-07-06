@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "provas-ai"
+version = "0.1.0"
+description = "Pipeline MVP para estruturar questoes de provas em PDF."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=2.0",
+    "pandas>=3.0",
+    "Pillow>=10.0",
+    "PyMuPDF>=1.24,<1.28",
+    "PySide6>=6.8",
+    "pytesseract>=0.3.13",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+cloud = ["cloudinary>=1.40"]
+gemini = ["google-genai>=2.0", "pydantic>=2.7"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+provas-ai = "provas_ai.cli:main"
+provas-ai-gui = "provas_ai.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vercel/
+template_atualizado.csv
+.env
+.env.*
+!.env.example

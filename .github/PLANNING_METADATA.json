@@ -1,0 +1,367 @@
+{
+  "project": "Provas AI (PDF → CSV)",
+  "planning_version": "1.0",
+  "date_generated": "2026-07-05T20:46:00Z",
+  "status": "PLANNING_COMPLETE_AWAITING_APPROVAL",
+  
+  "summary": {
+    "objective": "Formalizar aprendizado por banca como dataset rotulado + engine versionado + confidence explícito",
+    "scope": "Item 9 (Aprendizado por Banca) + Fase 4 (Items 7, 8, 10)",
+    "timeline_weeks": 6,
+    "cost_effort": "4 semanas Item 9 + 2-3 sem Items 7/8/10 (paralelo)",
+    "risk_level": "LOW",
+    "breaking_changes": false,
+    "approach": "Aditivo (v1=advisory, v2=vinculante após 95% acurácia)"
+  },
+
+  "deliverables": {
+    "planning_documents": [
+      {
+        "name": "ITEM9_PLANO_MIGRACAO_APRENDIZADO_BANCA.md",
+        "path": "docs/ITEM9_PLANO_MIGRACAO_APRENDIZADO_BANCA.md",
+        "size_kb": 10,
+        "purpose": "Especificação completa de Item 9: dataset + engine + v1→v2 migração"
+      },
+      {
+        "name": "FASE4_PLANOS_MIGRACAO_ITENS_7_8_10.md",
+        "path": "docs/FASE4_PLANOS_MIGRACAO_ITENS_7_8_10.md",
+        "size_kb": 13,
+        "purpose": "Plano de Items 7 (relatório), 8 (discursivas), 10 (gabarito)"
+      },
+      {
+        "name": "RESUMO_EXECUTIVO_PLANEJAMENTO.md",
+        "path": "docs/RESUMO_EXECUTIVO_PLANEJAMENTO.md",
+        "size_kb": 11,
+        "purpose": "Visão 360°: cronograma, regras, riscos, métricas, aprovação"
+      }
+    ],
+    "reference_documents": [
+      {
+        "name": "INDICE_LEITURA.md",
+        "path": ".github/INDICE_LEITURA.md",
+        "size_kb": 7,
+        "purpose": "Guia de navegação: qual ler? em quanto tempo? para quem?"
+      },
+      {
+        "name": "PLANEJAMENTO_ITEM9_FASE4.md",
+        "path": ".github/PLANEJAMENTO_ITEM9_FASE4.md",
+        "size_kb": 7,
+        "purpose": "Índice + FAQ + checklist pré-aprovação"
+      },
+      {
+        "name": "STATUS_OPERACIONAL_ITEM9_FASE4.md",
+        "path": ".github/STATUS_OPERACIONAL_ITEM9_FASE4.md",
+        "size_kb": 8,
+        "purpose": "Status operacional: timeline, bloqueios, métricas, reunião"
+      },
+      {
+        "name": "FORMULARIO_APROVACAO_ITEM9_FASE4.md",
+        "path": ".github/FORMULARIO_APROVACAO_ITEM9_FASE4.md",
+        "size_kb": 4,
+        "purpose": "✏️ Formulário assinável com 4 decisões críticas"
+      },
+      {
+        "name": "ITEM9_FASE1_EXECUCAO_DETALHADA.md",
+        "path": ".github/ITEM9_FASE1_EXECUCAO_DETALHADA.md",
+        "size_kb": 16,
+        "purpose": "🔒 Passo-a-passo (ativa após aprovação): criar 4 arquivos"
+      }
+    ],
+    "total_size_kb": 76,
+    "total_files": 8
+  },
+
+  "item9_overview": {
+    "title": "Aprendizado por Banca",
+    "current_state": "Padrões visuais em memória auxiliar (informal)",
+    "target_state": "Dataset rotulado + engine versionado + confidence explícito",
+    "files_to_create": [
+      {
+        "name": "config/banca_patterns_v1.json",
+        "type": "Dataset",
+        "purpose": "Padrões visuais por banca (ENEM, UNICAMP, UFMG, FUVEST, ITA)",
+        "immutable": true,
+        "versioning": "v1.0.0 (frozen at 0 items generated)"
+      },
+      {
+        "name": "src/provas_ai/banca_rules_engine_v1.py",
+        "type": "Engine",
+        "purpose": "Predição de layout, duplicatas, status com confidence",
+        "methods": ["predict_layout()", "predict_duplicate_risk()", "predict_status()"]
+      },
+      {
+        "name": "tests/fixtures/banca_learn_test_data.json",
+        "type": "Fixtures",
+        "purpose": "Casos de teste com respostas esperadas"
+      }
+    ],
+    "files_to_extend": [
+      {
+        "name": "config/question.schema.json",
+        "changes": "Adicionar campos opcionais: banca_confidence_score, banca_predicted_status, banca_decision_log"
+      },
+      {
+        "name": "src/provas_ai/parser.py",
+        "changes": "Chamar engine após extrair questão (advisory, não quebra core)"
+      }
+    ]
+  },
+
+  "item9_phases": [
+    {
+      "phase": 1,
+      "name": "Setup",
+      "duration_weeks": 1,
+      "deliverables": ["banca_patterns_v1.json", "banca_rules_engine_v1.py skeleton", "test fixtures"],
+      "tests": "pytest green",
+      "risk": "LOW"
+    },
+    {
+      "phase": 2,
+      "name": "Logic",
+      "duration_weeks": 1,
+      "deliverables": ["predict_layout() implemented", "predict_status() implemented", "unit tests"],
+      "tests": "pytest green + accuracy ≥ 80%",
+      "risk": "MEDIUM"
+    },
+    {
+      "phase": 3,
+      "name": "Integration",
+      "duration_weeks": 1,
+      "deliverables": ["parser.py calls engine", "confidence scores populated", "audit logs"],
+      "tests": "pytest + 5 real jobs",
+      "risk": "MEDIUM"
+    },
+    {
+      "phase": 4,
+      "name": "Validation",
+      "duration_weeks": 1,
+      "deliverables": ["15+ real jobs tested", "metrics collected", "client feedback"],
+      "tests": "production-like runs",
+      "risk": "LOW"
+    }
+  ],
+
+  "migration_pattern": {
+    "v1": {
+      "description": "Advisory (não vincula nada)",
+      "duration": "até atingir 95% acurácia",
+      "status_change": false,
+      "fields_filled": ["banca_confidence_score", "banca_predicted_status", "banca_decision_log"],
+      "user_decision": "Sempre humano revisa",
+      "breaking": false
+    },
+    "v2": {
+      "description": "Vinculante (usa modelo automaticamente)",
+      "trigger": "95%+ acurácia + aprovação cliente",
+      "status_change": true,
+      "condition": "confidence ≥ 95%",
+      "user_decision": "Modelo decide se confiança alta",
+      "breaking": false,
+      "rollback": "Volta para v1 se necessário"
+    }
+  },
+
+  "fase4_items": [
+    {
+      "item": 7,
+      "name": "Relatório Final Agregado",
+      "depends_on": "Item 9 ≥ 50%",
+      "start_week": 3,
+      "duration_weeks": 2,
+      "output": "final_report.json",
+      "contains": [
+        "Distribuição de status (gráfico)",
+        "Estatísticas de confiança",
+        "Bloqueios críticos listados",
+        "Status de imagens",
+        "Recomendação final (automática vs. revisão)"
+      ]
+    },
+    {
+      "item": 8,
+      "name": "Fluxo Discursivas",
+      "depends_on": "Nenhuma (paralelo)",
+      "start_week": 2,
+      "duration_weeks": 2,
+      "output": "discursivas.jsonl",
+      "contains": [
+        "Detecção de tipo (multipla_escolha, dissertativa, verdadeiro_falso, etc.)",
+        "Questões discursivas em arquivo separado",
+        "Não força em CSV 19-colunas (respeita estrutura)"
+      ]
+    },
+    {
+      "item": 10,
+      "name": "Validação Gabarito Oficial",
+      "depends_on": "Item 8 ≥ 50%",
+      "start_week": 6,
+      "duration_weeks": 3,
+      "input": "PDF/CSV com gabarito oficial",
+      "output": "Validação (não substitui revisão humana)",
+      "modules": ["gabarito_parser.py", "gabarito_validator.py"]
+    }
+  ],
+
+  "timeline": {
+    "wall_clock_time_weeks": 6,
+    "vs_sequential_weeks": 10,
+    "efficiency_gain_percent": 40,
+    "critical_path": "Item 9 → Item 7 → (Item 8 paralelo)",
+    "parallel_opportunities": [
+      "Item 9 + Item 8 (semanas 1-4)",
+      "Item 7 + Item 10 (semanas 4-6)"
+    ]
+  },
+
+  "rules_of_gold": [
+    {
+      "rule": 1,
+      "name": "Aditivo (Nunca quebra)",
+      "details": "Novo arquivo ou campo required=false. Jobs antigos funcionam. v1 é advisory."
+    },
+    {
+      "rule": 2,
+      "name": "Documentado antes de implementar",
+      "details": "Plano aprovado, schema definido, critério de sucesso claro. Não mexa sem plano."
+    },
+    {
+      "rule": 3,
+      "name": "Rastreável",
+      "details": "Cada decisão: confidence + reasoning. Audit log persistido 6+ meses."
+    },
+    {
+      "rule": 4,
+      "name": "Sem conflito com Codex",
+      "details": "NÃO toca: cli.py, parser.py core, review.py, server.ts, pdfExtractor.ts. Item 6 é dele."
+    }
+  ],
+
+  "success_metrics": {
+    "item9": [
+      {
+        "metric": "Acurácia layout",
+        "target": "≥ 92%",
+        "measure": "Comparar predição vs. manual"
+      },
+      {
+        "metric": "Acurácia status",
+        "target": "≥ 90%",
+        "measure": "Comparar recomendação vs. histórico"
+      },
+      {
+        "metric": "Cobertura bancas",
+        "target": "≥ 5",
+        "measure": "ENEM, UNICAMP, UFMG, FUVEST, ITA"
+      },
+      {
+        "metric": "False positives duplicata",
+        "target": "≤ 5%",
+        "measure": "Revisar falsos positivos"
+      },
+      {
+        "metric": "Confiança média",
+        "target": "≥ 75%",
+        "measure": "Média dos confidence_score"
+      },
+      {
+        "metric": "Jobs testados",
+        "target": "≥ 15",
+        "measure": "Batches reais, mix de bancas"
+      }
+    ]
+  },
+
+  "risks": [
+    {
+      "risk": "Codex mexe em parser.py enquanto trabalho",
+      "probability": "MEDIUM",
+      "impact": "HIGH",
+      "mitigation": "Avisar Codex, não tocar core logic, apenas heurística"
+    },
+    {
+      "risk": "Benchmark 95% é agressivo",
+      "probability": "MEDIUM",
+      "impact": "MEDIUM",
+      "mitigation": "Coletar métricas reais, ajustar em feedback"
+    },
+    {
+      "risk": "Falta especificação de bancas",
+      "probability": "LOW",
+      "impact": "MEDIUM",
+      "mitigation": "Usar ENEM/UNICAMP como seed, expandir"
+    }
+  ],
+
+  "approval_decisions": [
+    {
+      "decision": 1,
+      "question": "Começar Item 9?",
+      "options": ["SIM", "SIM depois", "NÃO"],
+      "status": "PENDING"
+    },
+    {
+      "decision": 2,
+      "question": "Cronograma 5-6 semanas é realista?",
+      "options": ["Sim", "Reduzir", "Estender"],
+      "status": "PENDING"
+    },
+    {
+      "decision": 3,
+      "question": "Regra v1=advisory é OK?",
+      "options": ["Sim", "Quero decisão automática já", "Ajustar benchmark"],
+      "status": "PENDING"
+    },
+    {
+      "decision": 4,
+      "question": "Conflito com Codex?",
+      "options": ["Sem conflito", "Pode mexer em X também", "Não pode mexer em Y"],
+      "status": "PENDING"
+    }
+  ],
+
+  "next_steps": {
+    "immediate": [
+      "Revisar documentos (2h)",
+      "Preencher formulário de aprovação (30min)",
+      "Confirmar decisões acima"
+    ],
+    "if_approved_today": [
+      "Dia 1 (2026-07-06): Branch + Fase 1 Setup",
+      "Dia 2-3: Fase 1 implementação",
+      "Dia 4: Validação Fase 1",
+      "Semana 2: Fase 2 Logic"
+    ],
+    "if_approved_next_week": [
+      "Confirmar ainda válido",
+      "Mesmo plano, inicio adiado"
+    ],
+    "if_rejected": [
+      "Discutir pontos de conflito",
+      "Refazer plano (1-2 dias)",
+      "Nova aprovação"
+    ]
+  },
+
+  "contacts": {
+    "questions": "Revisar .github/PLANEJAMENTO_ITEM9_FASE4.md (FAQ)",
+    "blockers": "Documentar em issue, marcar como 'blocked'",
+    "scope_changes": "Avisar antes de começar"
+  },
+
+  "document_locations": {
+    "root": "d:\\PDF CSV",
+    "docs": "d:\\PDF CSV\\docs",
+    "github": "d:\\PDF CSV\\.github",
+    "files": {
+      "ITEM9_PLANO_MIGRACAO_APRENDIZADO_BANCA.md": "d:\\PDF CSV\\docs\\ITEM9_PLANO_MIGRACAO_APRENDIZADO_BANCA.md",
+      "FASE4_PLANOS_MIGRACAO_ITENS_7_8_10.md": "d:\\PDF CSV\\docs\\FASE4_PLANOS_MIGRACAO_ITENS_7_8_10.md",
+      "RESUMO_EXECUTIVO_PLANEJAMENTO.md": "d:\\PDF CSV\\docs\\RESUMO_EXECUTIVO_PLANEJAMENTO.md",
+      "INDICE_LEITURA.md": "d:\\PDF CSV\\.github\\INDICE_LEITURA.md",
+      "PLANEJAMENTO_ITEM9_FASE4.md": "d:\\PDF CSV\\.github\\PLANEJAMENTO_ITEM9_FASE4.md",
+      "STATUS_OPERACIONAL_ITEM9_FASE4.md": "d:\\PDF CSV\\.github\\STATUS_OPERACIONAL_ITEM9_FASE4.md",
+      "FORMULARIO_APROVACAO_ITEM9_FASE4.md": "d:\\PDF CSV\\.github\\FORMULARIO_APROVACAO_ITEM9_FASE4.md",
+      "ITEM9_FASE1_EXECUCAO_DETALHADA.md": "d:\\PDF CSV\\.github\\ITEM9_FASE1_EXECUCAO_DETALHADA.md"
+    }
+  }
+}

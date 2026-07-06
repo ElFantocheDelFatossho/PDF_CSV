@@ -1,0 +1,757 @@
+{
+  "banca": "UERJ",
+  "aliases": [
+    "uerj2025"
+  ],
+  "status": "treinado_manual",
+  "questionMarkers": [],
+  "alternativeMarkers": [
+    "semore abcde",
+    "A prova usa alternativas A-D em pelo menos parte das questoes objetivas."
+  ],
+  "textBaseRules": [],
+  "statementRules": [
+    "."
+  ],
+  "imageRules": [
+    "Se uma questao tiver mais de uma imagem, agrupar tudo em uma unica imagem antes do Cloudinary.",
+    "Ignorar logos, cabecalhos, rodapes e marcas repetidas da prova."
+  ],
+  "layoutRules": [
+    "Aprendido por recorte manual em UERJ2025-Q03 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 265.02 pt na horizontal e 37.68 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UERJ2025-Q30 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 115.35 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UERJ2025-Q31 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 309.47 pt na horizontal e 186.16 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UERJ2025-Q34 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 213.82 pt na horizontal e 25.31 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UERJ2025-Q40 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 29.82 pt na horizontal e 24.75 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UERJ2025-Q44 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 171.62 pt na horizontal e 114.74 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UERJ2025-Q46 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 159.24 pt na horizontal e 88.86 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UERJ2025-Q54 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 19.57 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UERJ2025-Q60 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 250.67 pt na horizontal e 37.36 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 258.03 pt na horizontal e 267.39 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 68.44 pt na horizontal e 27.89 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 16.05 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 137.73 pt na horizontal e 109.73 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 206.41 pt na horizontal e 230.47 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UERJ2025-Q60 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 259.48 pt na horizontal e 34.68 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UERJ2025-Q44 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 99.3 pt na horizontal e 48.28 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 248.78 pt na horizontal e 165.53 pt na vertical antes de fechar o asset.",
+    "Aprendido por recorte manual em UERJ2025-Q30 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 1.13 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+    "22 asset(s) ficaram sem dono seguro; exigir revisao antes de associar a questao.",
+    "Nao misturar imagem, texto-base ou alternativas de questoes vizinhas."
+  ],
+  "examples": [
+    "PDF UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf: banca revisada como UERJ; 67 questoes detectadas; 13 com imagem; 14 imagens sem dono seguro; amostras UERJ2025-Q01, UERJ2025-Q02, UERJ2025-Q03, UERJ2025-Q04, UERJ2025-Q06, UERJ2025-Q07, UERJ2025-Q08, UERJ2025-Q09, UERJ2025-Q10, UERJ2025-Q11",
+    "PDF UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf: banca revisada como UERJ; 67 questoes detectadas; 13 com imagem; 18 imagens sem dono seguro; amostras UERJ2025-Q01, UERJ2025-Q02, UERJ2025-Q03, UERJ2025-Q04, UERJ2025-Q06, UERJ2025-Q07, UERJ2025-Q08, UERJ2025-Q09, UERJ2025-Q10, UERJ2025-Q11",
+    "PDF UERJ_2019_2015_ED_HISTORIA.pdf: banca revisada como UERJ; 22 imagens sem dono seguro"
+  ],
+  "learnedInsights": [
+    "Aprendi 0 questao(oes) para UERJ.",
+    "Nao detectei imagem segura em questoes desta execucao.",
+    "Nao detectei texto-base estruturado nesta execucao.",
+    "22 imagem(ns) ficaram sem dono seguro e nao devem ser usadas por chute.",
+    "O aprendizado e opcional: revisar a banca nao bloqueia salvar ou baixar o CSV."
+  ],
+  "visualExamples": [
+    {
+      "id": "1e13b629-fa7e-48d5-be9c-a9990fdc5bff",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q03 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "1e13b629-fa7e-48d5-be9c-a9990fdc5bff.png",
+      "url": "/api/banca-patterns/UERJ/images/1e13b629-fa7e-48d5-be9c-a9990fdc5bff.png",
+      "mimeType": "image/png",
+      "size": 25439,
+      "createdAt": "2026-07-03T23:25:28.289Z"
+    },
+    {
+      "id": "21cc51a4-ccbb-40d6-88ee-f6f86b08c415",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q08 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "21cc51a4-ccbb-40d6-88ee-f6f86b08c415.png",
+      "url": "/api/banca-patterns/UERJ/images/21cc51a4-ccbb-40d6-88ee-f6f86b08c415.png",
+      "mimeType": "image/png",
+      "size": 589759,
+      "createdAt": "2026-07-03T23:25:28.294Z"
+    },
+    {
+      "id": "b76614d1-41f5-4697-99da-3e232d63e77d",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q30 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "b76614d1-41f5-4697-99da-3e232d63e77d.png",
+      "url": "/api/banca-patterns/UERJ/images/b76614d1-41f5-4697-99da-3e232d63e77d.png",
+      "mimeType": "image/png",
+      "size": 15841,
+      "createdAt": "2026-07-03T23:25:28.297Z"
+    },
+    {
+      "id": "285367b2-6511-4560-82e5-aba06ce1ece0",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q31 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "285367b2-6511-4560-82e5-aba06ce1ece0.png",
+      "url": "/api/banca-patterns/UERJ/images/285367b2-6511-4560-82e5-aba06ce1ece0.png",
+      "mimeType": "image/png",
+      "size": 53102,
+      "createdAt": "2026-07-03T23:25:28.300Z"
+    },
+    {
+      "id": "418d5c60-53cb-406d-b5f1-373d70bb3072",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q34 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "418d5c60-53cb-406d-b5f1-373d70bb3072.png",
+      "url": "/api/banca-patterns/UERJ/images/418d5c60-53cb-406d-b5f1-373d70bb3072.png",
+      "mimeType": "image/png",
+      "size": 24475,
+      "createdAt": "2026-07-03T23:25:28.304Z"
+    },
+    {
+      "id": "f5c60b08-8665-4bf3-bc57-d622b04a937c",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q40 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "f5c60b08-8665-4bf3-bc57-d622b04a937c.png",
+      "url": "/api/banca-patterns/UERJ/images/f5c60b08-8665-4bf3-bc57-d622b04a937c.png",
+      "mimeType": "image/png",
+      "size": 36096,
+      "createdAt": "2026-07-03T23:25:28.307Z"
+    },
+    {
+      "id": "943bded9-e4a4-49f8-8a3f-35c9fe1fa717",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q44 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "943bded9-e4a4-49f8-8a3f-35c9fe1fa717.png",
+      "url": "/api/banca-patterns/UERJ/images/943bded9-e4a4-49f8-8a3f-35c9fe1fa717.png",
+      "mimeType": "image/png",
+      "size": 164006,
+      "createdAt": "2026-07-03T23:25:28.310Z"
+    },
+    {
+      "id": "156a2d4c-adbc-4684-905a-53f00e39a706",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q46 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "156a2d4c-adbc-4684-905a-53f00e39a706.png",
+      "url": "/api/banca-patterns/UERJ/images/156a2d4c-adbc-4684-905a-53f00e39a706.png",
+      "mimeType": "image/png",
+      "size": 32698,
+      "createdAt": "2026-07-03T23:25:28.312Z"
+    },
+    {
+      "id": "f5644bab-4a66-4136-b65f-8c993e8f55fa",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q42 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "f5644bab-4a66-4136-b65f-8c993e8f55fa.png",
+      "url": "/api/banca-patterns/UERJ/images/f5644bab-4a66-4136-b65f-8c993e8f55fa.png",
+      "mimeType": "image/png",
+      "size": 41239,
+      "createdAt": "2026-07-03T23:53:26.379Z"
+    },
+    {
+      "id": "2c54cd0f-ac82-49b1-aa3d-083f9f234e47",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q48 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "2c54cd0f-ac82-49b1-aa3d-083f9f234e47.jpg",
+      "url": "/api/banca-patterns/UERJ/images/2c54cd0f-ac82-49b1-aa3d-083f9f234e47.jpg",
+      "mimeType": "image/jpeg",
+      "size": 4118504,
+      "createdAt": "2026-07-03T23:53:26.384Z"
+    },
+    {
+      "id": "17882f3e-642c-48be-8858-f72617eec152",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q50 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "17882f3e-642c-48be-8858-f72617eec152.jpg",
+      "url": "/api/banca-patterns/UERJ/images/17882f3e-642c-48be-8858-f72617eec152.jpg",
+      "mimeType": "image/jpeg",
+      "size": 301756,
+      "createdAt": "2026-07-03T23:53:26.388Z"
+    },
+    {
+      "id": "7be999d1-6c0c-4122-8106-dff01ef581fe",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q54 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "7be999d1-6c0c-4122-8106-dff01ef581fe.jpg",
+      "url": "/api/banca-patterns/UERJ/images/7be999d1-6c0c-4122-8106-dff01ef581fe.jpg",
+      "mimeType": "image/jpeg",
+      "size": 4148250,
+      "createdAt": "2026-07-03T23:53:26.392Z"
+    },
+    {
+      "id": "6d4937de-a8d5-4283-9277-0f42b0c1124d",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q57 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "6d4937de-a8d5-4283-9277-0f42b0c1124d.jpg",
+      "url": "/api/banca-patterns/UERJ/images/6d4937de-a8d5-4283-9277-0f42b0c1124d.jpg",
+      "mimeType": "image/jpeg",
+      "size": 1735214,
+      "createdAt": "2026-07-03T23:53:26.396Z"
+    },
+    {
+      "id": "68cc6e6c-631e-4d36-baff-1b873af52ee2",
+      "role": "imagem_cloudinary",
+      "label": "UERJ2025-Q60 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "68cc6e6c-631e-4d36-baff-1b873af52ee2.png",
+      "url": "/api/banca-patterns/UERJ/images/68cc6e6c-631e-4d36-baff-1b873af52ee2.png",
+      "mimeType": "image/png",
+      "size": 242834,
+      "createdAt": "2026-07-03T23:53:26.399Z"
+    },
+    {
+      "id": "8dc10801-f64e-43bd-9fb4-8b03cb72739d",
+      "role": "imagem_cloudinary",
+      "label": "uerj_2025_prova_1_exame_qualificacao:p5:layout2 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "8dc10801-f64e-43bd-9fb4-8b03cb72739d.png",
+      "url": "/api/banca-patterns/UERJ/images/8dc10801-f64e-43bd-9fb4-8b03cb72739d.png",
+      "mimeType": "image/png",
+      "size": 103885,
+      "createdAt": "2026-07-03T23:53:26.401Z"
+    },
+    {
+      "id": "8b7f4e80-a3f8-45af-871d-c10c504edd9e",
+      "role": "imagem_cloudinary",
+      "label": "uerj_2025_prova_1_exame_qualificacao:p20:layout1 - revisao",
+      "notes": "Imagem observada na revisao deste PDF; usar como exemplo visual desta banca.",
+      "filename": "8b7f4e80-a3f8-45af-871d-c10c504edd9e.png",
+      "url": "/api/banca-patterns/UERJ/images/8b7f4e80-a3f8-45af-871d-c10c504edd9e.png",
+      "mimeType": "image/png",
+      "size": 24802,
+      "createdAt": "2026-07-03T23:53:26.404Z"
+    }
+  ],
+  "cropLearnings": [
+    {
+      "id": "e2f11ea9-9d10-40fa-ac1c-24cb8061ded8",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 4,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p4:layout1",
+      "codigoQuestao": "UERJ2025-Q03",
+      "oldBbox": [
+        168.94,
+        464.09,
+        262.44,
+        542.61
+      ],
+      "newBbox": [
+        116.61,
+        426.41,
+        527.46,
+        570.17
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 52.33,
+      "deltaTop": 37.68,
+      "deltaRight": 265.02,
+      "deltaBottom": 27.56,
+      "horizontalPadding": 265.02,
+      "verticalPadding": 37.68,
+      "layoutRule": "Aprendido por recorte manual em UERJ2025-Q03 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 265.02 pt na horizontal e 37.68 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:12:26.955Z"
+    },
+    {
+      "id": "87bc611c-14be-4f5a-abdc-dea1d24e3243",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 19,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p19:layout1",
+      "codigoQuestao": "UERJ2025-Q30",
+      "oldBbox": [
+        287.94,
+        489.79,
+        424.25,
+        626.09
+      ],
+      "newBbox": [
+        172.59,
+        489.79,
+        424.25,
+        626.09
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 115.35,
+      "deltaTop": 0,
+      "deltaRight": 0,
+      "deltaBottom": 0,
+      "horizontalPadding": 115.35,
+      "verticalPadding": 0,
+      "layoutRule": "Aprendido por recorte manual em UERJ2025-Q30 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 115.35 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:13:20.608Z"
+    },
+    {
+      "id": "64a28adc-3d11-4472-af05-6bb17464a679",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 20,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p20:layout1",
+      "codigoQuestao": "UERJ2025-Q31",
+      "oldBbox": [
+        133.68,
+        100.95,
+        234.75,
+        191.61
+      ],
+      "newBbox": [
+        72.35,
+        100.95,
+        544.22,
+        377.77
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 61.33,
+      "deltaTop": 0,
+      "deltaRight": 309.47,
+      "deltaBottom": 186.16,
+      "horizontalPadding": 309.47,
+      "verticalPadding": 186.16,
+      "layoutRule": "Aprendido por recorte manual em UERJ2025-Q31 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 309.47 pt na horizontal e 186.16 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:13:54.253Z"
+    },
+    {
+      "id": "75acb8c7-42de-4a3e-a447-558473f1ad43",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 21,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p21:img1",
+      "codigoQuestao": "UERJ2025-Q34",
+      "oldBbox": [
+        195.02,
+        327.63,
+        245.57,
+        393.29
+      ],
+      "newBbox": [
+        170.83,
+        302.32,
+        459.39,
+        418.04
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 24.19,
+      "deltaTop": 25.31,
+      "deltaRight": 213.82,
+      "deltaBottom": 24.75,
+      "horizontalPadding": 213.82,
+      "verticalPadding": 25.31,
+      "layoutRule": "Aprendido por recorte manual em UERJ2025-Q34 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 213.82 pt na horizontal e 25.31 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:14:53.864Z"
+    },
+    {
+      "id": "6b7a7a24-5c16-4807-94ed-754bccce034e",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 23,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p23:layout1",
+      "codigoQuestao": "UERJ2025-Q40",
+      "oldBbox": [
+        227.77,
+        257.45,
+        404.53,
+        364.78
+      ],
+      "newBbox": [
+        206.95,
+        232.7,
+        434.35,
+        375.47
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 20.82,
+      "deltaTop": 24.75,
+      "deltaRight": 29.82,
+      "deltaBottom": 10.69,
+      "horizontalPadding": 29.82,
+      "verticalPadding": 24.75,
+      "layoutRule": "Aprendido por recorte manual em UERJ2025-Q40 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 29.82 pt na horizontal e 24.75 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:16:03.440Z"
+    },
+    {
+      "id": "6a44a7af-6e9e-48d3-843c-169b24e4f298",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 24,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p24:img1",
+      "codigoQuestao": "UERJ2025-Q44",
+      "oldBbox": [
+        201.38,
+        406.68,
+        270.69,
+        448.82
+      ],
+      "newBbox": [
+        170.43,
+        362.81,
+        442.31,
+        563.56
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 30.95,
+      "deltaTop": 43.87,
+      "deltaRight": 171.62,
+      "deltaBottom": 114.74,
+      "horizontalPadding": 171.62,
+      "verticalPadding": 114.74,
+      "layoutRule": "Aprendido por recorte manual em UERJ2025-Q44 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 171.62 pt na horizontal e 114.74 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:16:46.609Z"
+    },
+    {
+      "id": "3867522f-70cf-45b8-ba54-11e4ac133ba6",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 25,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p25:layout1",
+      "codigoQuestao": "UERJ2025-Q46",
+      "oldBbox": [
+        239.59,
+        176.03,
+        415.64,
+        261.39
+      ],
+      "newBbox": [
+        80.35,
+        87.17,
+        572.06,
+        290.07
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 159.24,
+      "deltaTop": 88.86,
+      "deltaRight": 156.42,
+      "deltaBottom": 28.68,
+      "horizontalPadding": 159.24,
+      "verticalPadding": 88.86,
+      "layoutRule": "Aprendido por recorte manual em UERJ2025-Q46 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 159.24 pt na horizontal e 88.86 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:17:20.517Z"
+    },
+    {
+      "id": "cd690fa3-e20f-455d-94eb-7ebdc1d3b45c",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 33,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p33:img1",
+      "codigoQuestao": "UERJ2025-Q54",
+      "oldBbox": [
+        153.14,
+        77.05,
+        486.05,
+        331.72
+      ],
+      "newBbox": [
+        153.14,
+        57.48,
+        486.05,
+        331.99
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 0,
+      "deltaTop": 19.57,
+      "deltaRight": 0,
+      "deltaBottom": 0.27,
+      "horizontalPadding": 0,
+      "verticalPadding": 19.57,
+      "layoutRule": "Aprendido por recorte manual em UERJ2025-Q54 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 0 pt na horizontal e 19.57 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:19:27.995Z"
+    },
+    {
+      "id": "541e2f47-7a1f-4251-ab78-557f620b5a9b",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 37,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p37:img1",
+      "codigoQuestao": "UERJ2025-Q60",
+      "oldBbox": [
+        333.59,
+        84.03,
+        550.57,
+        226.25
+      ],
+      "newBbox": [
+        82.92,
+        50.47,
+        565.76,
+        263.61
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 250.67,
+      "deltaTop": 33.56,
+      "deltaRight": 15.19,
+      "deltaBottom": 37.36,
+      "horizontalPadding": 250.67,
+      "verticalPadding": 37.36,
+      "layoutRule": "Aprendido por recorte manual em UERJ2025-Q60 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 250.67 pt na horizontal e 37.36 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:21:03.349Z"
+    },
+    {
+      "id": "ac1b8c8e-91da-4b5f-a7e7-3109b9a50bef",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 5,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p5:layout2",
+      "codigoQuestao": "",
+      "oldBbox": [
+        119.04,
+        592.36,
+        301.47,
+        674.47
+      ],
+      "newBbox": [
+        69.32,
+        324.97,
+        559.5,
+        735.86
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 49.72,
+      "deltaTop": 267.39,
+      "deltaRight": 258.03,
+      "deltaBottom": 61.39,
+      "horizontalPadding": 258.03,
+      "verticalPadding": 267.39,
+      "layoutRule": "Aprendido por recorte manual (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 258.03 pt na horizontal e 267.39 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:21:34.362Z"
+    },
+    {
+      "id": "04c9fbdd-3a28-4ea3-85b2-f2c086c076d5",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 22,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p22:layout1",
+      "codigoQuestao": "",
+      "oldBbox": [
+        233.32,
+        506.22,
+        366.73,
+        608.85
+      ],
+      "newBbox": [
+        207.97,
+        478.33,
+        435.17,
+        621.53
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 25.35,
+      "deltaTop": 27.89,
+      "deltaRight": 68.44,
+      "deltaBottom": 12.68,
+      "horizontalPadding": 68.44,
+      "verticalPadding": 27.89,
+      "layoutRule": "Aprendido por recorte manual (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 68.44 pt na horizontal e 27.89 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:21:56.189Z"
+    },
+    {
+      "id": "f874a3b3-685e-4131-bad4-73dfa28a5d81",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 24,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p24:layout1",
+      "codigoQuestao": "",
+      "oldBbox": [
+        223.52,
+        99.25,
+        431.36,
+        150.12
+      ],
+      "newBbox": [
+        207.47,
+        99.25,
+        431.36,
+        150.12
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 16.05,
+      "deltaTop": 0,
+      "deltaRight": 0,
+      "deltaBottom": 0,
+      "horizontalPadding": 16.05,
+      "verticalPadding": 0,
+      "layoutRule": "Aprendido por recorte manual (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 16.05 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:22:21.424Z"
+    },
+    {
+      "id": "66f8cc6a-690b-4353-b8f4-33a8490a1b13",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 24,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p24:img2",
+      "codigoQuestao": "",
+      "oldBbox": [
+        322.74,
+        365.51,
+        408.29,
+        451.07
+      ],
+      "newBbox": [
+        185.01,
+        363.48,
+        435.5,
+        560.8
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 137.73,
+      "deltaTop": 2.03,
+      "deltaRight": 27.21,
+      "deltaBottom": 109.73,
+      "horizontalPadding": 137.73,
+      "verticalPadding": 109.73,
+      "layoutRule": "Aprendido por recorte manual (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 137.73 pt na horizontal e 109.73 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:50:27.334Z"
+    },
+    {
+      "id": "874eb5e5-da96-4115-be5a-e248c5a13e34",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 5,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p5:layout2",
+      "codigoQuestao": "",
+      "oldBbox": [
+        77.04,
+        550.36,
+        343.47,
+        716.47
+      ],
+      "newBbox": [
+        81.03,
+        319.89,
+        549.88,
+        744.99
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 0,
+      "deltaTop": 230.47,
+      "deltaRight": 206.41,
+      "deltaBottom": 28.52,
+      "horizontalPadding": 206.41,
+      "verticalPadding": 230.47,
+      "layoutRule": "Aprendido por recorte manual (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 206.41 pt na horizontal e 230.47 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:51:02.492Z"
+    },
+    {
+      "id": "f1b3ff46-8e06-4788-b186-0e9f8479581e",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 37,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p37:img1",
+      "codigoQuestao": "UERJ2025-Q60",
+      "oldBbox": [
+        333.59,
+        84.03,
+        550.57,
+        226.25
+      ],
+      "newBbox": [
+        74.11,
+        49.35,
+        550.57,
+        243.59
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 259.48,
+      "deltaTop": 34.68,
+      "deltaRight": 0,
+      "deltaBottom": 17.34,
+      "horizontalPadding": 259.48,
+      "verticalPadding": 34.68,
+      "layoutRule": "Aprendido por recorte manual em UERJ2025-Q60 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 259.48 pt na horizontal e 34.68 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-03T23:51:28.311Z"
+    },
+    {
+      "id": "df8ab362-512a-42bf-9b55-160deb1d2418",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 24,
+      "assetId": "uerj2025_q44:imagem_unica",
+      "codigoQuestao": "UERJ2025-Q44",
+      "oldBbox": [
+        201.38,
+        406.68,
+        333.34,
+        538.53
+      ],
+      "newBbox": [
+        192.48,
+        358.4,
+        432.64,
+        568.06
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 8.9,
+      "deltaTop": 48.28,
+      "deltaRight": 99.3,
+      "deltaBottom": 29.53,
+      "horizontalPadding": 99.3,
+      "verticalPadding": 48.28,
+      "layoutRule": "Aprendido por recorte manual em UERJ2025-Q44 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 99.3 pt na horizontal e 48.28 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-04T00:48:04.641Z"
+    },
+    {
+      "id": "2eacbc1e-030f-4a92-90a2-bbffd2b62c8e",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 36,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p36:img4",
+      "codigoQuestao": "",
+      "oldBbox": [
+        100.8,
+        412.3,
+        306.72,
+        550.5
+      ],
+      "newBbox": [
+        86.18,
+        246.77,
+        555.5,
+        570.17
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 14.62,
+      "deltaTop": 165.53,
+      "deltaRight": 248.78,
+      "deltaBottom": 19.67,
+      "horizontalPadding": 248.78,
+      "verticalPadding": 165.53,
+      "layoutRule": "Aprendido por recorte manual (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 248.78 pt na horizontal e 165.53 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-04T00:49:32.927Z"
+    },
+    {
+      "id": "a5d8d68f-6573-42b5-9ce8-0684d788f9c5",
+      "sourcePdf": "UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf",
+      "page": 19,
+      "assetId": "uerj_2025_prova_1_exame_qualificacao:p19:layout1",
+      "codigoQuestao": "UERJ2025-Q30",
+      "oldBbox": [
+        136.33,
+        447.79,
+        466.25,
+        668.09
+      ],
+      "newBbox": [
+        137.46,
+        487.72,
+        467.38,
+        624.22
+      ],
+      "pageWidth": 581.1,
+      "pageHeight": 779.53,
+      "deltaLeft": 0,
+      "deltaTop": 0,
+      "deltaRight": 1.13,
+      "deltaBottom": 0,
+      "horizontalPadding": 1.13,
+      "verticalPadding": 0,
+      "layoutRule": "Aprendido por recorte manual em UERJ2025-Q30 (UERJ_2025_PROVA_1_EXAME_QUALIFICACAO.pdf): ao detectar visual da questao, expandir a busca do crop em ate 1.13 pt na horizontal e 0 pt na vertical antes de fechar o asset.",
+      "createdAt": "2026-07-04T00:50:50.789Z"
+    }
+  ],
+  "updatedAt": "2026-07-06T07:35:17.241Z"
+}

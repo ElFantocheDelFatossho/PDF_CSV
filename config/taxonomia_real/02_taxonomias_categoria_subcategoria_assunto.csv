@@ -1,0 +1,344 @@
+﻿ordem;categoria;subcategoria;assunto
+1;Ciências da Natureza;Biologia;Citologia: Bioenergética
+2;Ciências da Natureza;Biologia;Citologia: Célula: estrutura e composição
+3;Ciências da Natureza;Biologia;Citologia: Composição química celular: compostos inorgânicos, carboidratos, lipídios e proteínas (função estrutural)
+4;Ciências da Natureza;Biologia;Citologia: Fermentação
+5;Ciências da Natureza;Biologia;Citologia: Fotossíntese
+6;Ciências da Natureza;Biologia;Citologia: Membrana celular e citoplasma
+7;Ciências da Natureza;Biologia;Citologia: Origem da vida
+8;Ciências da Natureza;Biologia;Citologia: Proteínas e enzimas
+9;Ciências da Natureza;Biologia;Citologia: Quimiossíntese
+10;Ciências da Natureza;Biologia;Citologia: Respiração celular
+11;Ciências da Natureza;Biologia;Ecologia: Biomas e preservação ambiental
+12;Ciências da Natureza;Biologia;Ecologia: Ciclos biogeoquímicos (Ciclo da água)
+13;Ciências da Natureza;Biologia;Ecologia: Espécies invasoras e controle biológico
+14;Ciências da Natureza;Biologia;Ecologia: Eutrofização e biomagnificação
+15;Ciências da Natureza;Biologia;Ecologia: Fluxo de energia e matéria
+16;Ciências da Natureza;Biologia;Ecologia: Poluição (Aquecimento global, POPs, biorremediação, água e ar)
+17;Ciências da Natureza;Biologia;Ecologia: Populações
+18;Ciências da Natureza;Biologia;Ecologia: Relações ecológicas
+19;Ciências da Natureza;Biologia;Ecologia: Sucessão ecológica
+20;Ciências da Natureza;Biologia;Evolução: Construção histórica e mecanismos
+21;Ciências da Natureza;Biologia;Evolução: Darwinismo, neodarwinismo, especiação, lamarquismo
+22;Ciências da Natureza;Biologia;Evolução: Evolução biológica
+23;Ciências da Natureza;Biologia;Evolução: Fungos
+24;Ciências da Natureza;Biologia;Evolução: Monera
+25;Ciências da Natureza;Biologia;Evolução: Protistas
+26;Ciências da Natureza;Biologia;Evolução: Reinos
+27;Ciências da Natureza;Biologia;Evolução: Teorias da evolução
+28;Ciências da Natureza;Biologia;Evolução: Vegetal
+29;Ciências da Natureza;Biologia;Fisiologia Animal: Coração e vasos sanguíneos
+30;Ciências da Natureza;Biologia;Fisiologia Animal: Digestório
+31;Ciências da Natureza;Biologia;Fisiologia Animal: Embriologia
+32;Ciências da Natureza;Biologia;Fisiologia Animal: Endócrino
+33;Ciências da Natureza;Biologia;Fisiologia Animal: Excretor
+34;Ciências da Natureza;Biologia;Fisiologia Animal: Histologia
+35;Ciências da Natureza;Biologia;Fisiologia Animal: Locomotor
+36;Ciências da Natureza;Biologia;Fisiologia Animal: Nervoso
+37;Ciências da Natureza;Biologia;Fisiologia Animal: Reprodutivo
+38;Ciências da Natureza;Biologia;Fisiologia Animal: Respiratório
+39;Ciências da Natureza;Biologia;Fisiologia Animal: Sangue e imunologia
+40;Ciências da Natureza;Biologia;Fisiologia Animal: Sistemas
+41;Ciências da Natureza;Biologia;Fisiologia Animal: Tecido conjuntivo ósseo e cartilaginoso
+42;Ciências da Natureza;Biologia;Fisiologia Animal: Tecido epitelial de revestimento
+43;Ciências da Natureza;Biologia;Fisiologia Animal: Tecido linfático
+44;Ciências da Natureza;Biologia;Fisiologia Animal: Tecido muscular
+45;Ciências da Natureza;Biologia;Fisiologia Animal: Tecido nervoso
+46;Ciências da Natureza;Biologia;Fisiologia Animal: Tecido Sanguíneo
+47;Ciências da Natureza;Biologia;Fisiologia Vegetal: Briófitas, pteridófitas, gimnospermas, angiospermas
+48;Ciências da Natureza;Biologia;Fisiologia Vegetal: Fisiologia Vegetal
+49;Ciências da Natureza;Biologia;Fisiologia Vegetal: Fungos, algas e ciclos de vida
+50;Ciências da Natureza;Biologia;Fisiologia Vegetal: Histologia e morfologia vegetal
+51;Ciências da Natureza;Biologia;Fisiologia Vegetal: Hormônios vegetais
+52;Ciências da Natureza;Biologia;Fisiologia Vegetal: Morfofisiologia (caules, folhas)
+53;Ciências da Natureza;Biologia;Fisiologia Vegetal: Sistemas de transporte (floema e xilema)
+54;Ciências da Natureza;Biologia;Fisiologia Vegetal: Transpiração e reposição de água
+55;Ciências da Natureza;Biologia;Genética: Alelos múltiplos e herança dos grupos sanguíneos humanos
+56;Ciências da Natureza;Biologia;Genética: Código genético
+57;Ciências da Natureza;Biologia;Genética: DNA, síntese proteica e regulação gênica
+58;Ciências da Natureza;Biologia;Genética: Engenharia genética
+59;Ciências da Natureza;Biologia;Genética: Genética molecular
+60;Ciências da Natureza;Biologia;Genética: Herança sexual
+61;Ciências da Natureza;Biologia;Genética: Interação gênica e ligação gênica
+62;Ciências da Natureza;Biologia;Genética: Leis de Mendel
+63;Ciências da Natureza;Biologia;Genética: Mutações gênicas
+64;Ciências da Natureza;Biologia;Zoologia: Classificação biológica
+65;Ciências da Natureza;Biologia;Zoologia: Equinodermos, peixes e cordados
+66;Ciências da Natureza;Biologia;Zoologia: Moluscos, anelídeos, artrópodes
+67;Ciências da Natureza;Biologia;Zoologia: Nomenclatura científica e noções filogenéticas
+68;Ciências da Natureza;Biologia;Zoologia: Poríferos, cnidários, platelmintos, nematelmintos
+69;Ciências da Natureza;Biologia;Zoologia: Protozoários e protozooses
+70;Ciências da Natureza;Física;Cinemática: Aceleração vetorial
+71;Ciências da Natureza;Física;Cinemática: Composição de movimentos
+72;Ciências da Natureza;Física;Cinemática: Dinâmica
+73;Ciências da Natureza;Física;Cinemática: Grandezas físicas
+74;Ciências da Natureza;Física;Cinemática: Movimento circular
+75;Ciências da Natureza;Física;Cinemática: Movimento uniforme
+76;Ciências da Natureza;Física;Cinemática: Movimento uniformemente variado
+77;Ciências da Natureza;Física;Cinemática: Operações com vetores
+78;Ciências da Natureza;Física;Cinemática: Velocidade vetorial
+79;Ciências da Natureza;Física;Dinâmica Energética: Colisões
+80;Ciências da Natureza;Física;Dinâmica Energética: Equivalência massa-energia
+81;Ciências da Natureza;Física;Dinâmica Energética: Impulso e quantidade de movimento
+82;Ciências da Natureza;Física;Dinâmica Energética: Obtenção de energia elétrica
+83;Ciências da Natureza;Física;Dinâmica Energética: Potência, máquina e rendimento
+84;Ciências da Natureza;Física;Dinâmica Energética: Quedas dágua
+85;Ciências da Natureza;Física;Dinâmica Energética: Reatores nucleares
+86;Ciências da Natureza;Física;Dinâmica Energética: Sistemas conservativos e não conservativos
+87;Ciências da Natureza;Física;Dinâmica Energética: Sistemas isolados e conservação da quantidade de movimento
+88;Ciências da Natureza;Física;Dinâmica Energética: Teorema de energia cinética
+89;Ciências da Natureza;Física;Dinâmica Energética: Teorema de energia potencial
+90;Ciências da Natureza;Física;Dinâmica Energética: Trabalho de uma força
+91;Ciências da Natureza;Física;Eletromagnetismo: Campo magnético devido à corrente
+92;Ciências da Natureza;Física;Eletromagnetismo: Campo magnético devido a ímãs
+93;Ciências da Natureza;Física;Eletromagnetismo: Campo magnético terrestre
+94;Ciências da Natureza;Física;Eletromagnetismo: Espira
+95;Ciências da Natureza;Física;Eletromagnetismo: Fio reto
+96;Ciências da Natureza;Física;Eletromagnetismo: Força magnética
+97;Ciências da Natureza;Física;Eletromagnetismo: Ímãs
+98;Ciências da Natureza;Física;Eletromagnetismo: Indução eletromagnética (Lei de Lenz)
+99;Ciências da Natureza;Física;Eletrostática e Eletricidade: Campo elétrico
+100;Ciências da Natureza;Física;Eletrostática e Eletricidade: Capacitores
+101;Ciências da Natureza;Física;Eletrostática e Eletricidade: Corrente elétrica
+102;Ciências da Natureza;Física;Eletrostática e Eletricidade: Dinâmica das cargas elétricas
+103;Ciências da Natureza;Física;Eletrostática e Eletricidade: Eletrodinâmica (Leis de Kirchhoff)
+104;Ciências da Natureza;Física;Eletrostática e Eletricidade: Energia potencial e potencial elétrico
+105;Ciências da Natureza;Física;Eletrostática e Eletricidade: Força elétrica (Lei de Coulomb)
+106;Ciências da Natureza;Física;Eletrostática e Eletricidade: Potência elétrica
+107;Ciências da Natureza;Física;Eletrostática e Eletricidade: Processos de eletrização
+108;Ciências da Natureza;Física;Eletrostática e Eletricidade: Resistores, medidores elétricos, geradores e receptores
+109;Ciências da Natureza;Física;Estática: Estática dos corpos sólidos
+110;Ciências da Natureza;Física;Estática: Hidrostática
+111;Ciências da Natureza;Física;Força: Balística
+112;Ciências da Natureza;Física;Força: Força resultante
+113;Ciências da Natureza;Física;Força: Leis da gravitação
+114;Ciências da Natureza;Física;Força: Leis de Newton
+115;Ciências da Natureza;Física;Força: Movimento circular
+116;Ciências da Natureza;Física;Força: Órbitas
+117;Ciências da Natureza;Física;Força: Plano inclinado
+118;Ciências da Natureza;Física;Força: Sistemas de corpos interagindo e elementos de transmissores de força
+119;Ciências da Natureza;Física;Força: Tipos
+120;Ciências da Natureza;Física;Ondulatória: Difração
+121;Ciências da Natureza;Física;Ondulatória: Equação fundamental
+122;Ciências da Natureza;Física;Ondulatória: Fenômenos ondulatórios
+123;Ciências da Natureza;Física;Ondulatória: Ondas eletromagnéticas
+124;Ciências da Natureza;Física;Ondulatória: Polarização
+125;Ciências da Natureza;Física;Ondulatória: Reflexão, eco, reverberação e refração de ondas
+126;Ciências da Natureza;Física;Ondulatória: Refração e reflexão de cordas
+127;Ciências da Natureza;Física;Ondulatória: Ressonância
+128;Ciências da Natureza;Física;Ondulatória: Som
+129;Ciências da Natureza;Física;Óptica Geométrica: Fundamentos
+130;Ciências da Natureza;Física;Óptica Geométrica: Lentes esféricas
+131;Ciências da Natureza;Física;Óptica Geométrica: Óptica da visão
+132;Ciências da Natureza;Física;Óptica Geométrica: Reflexão
+133;Ciências da Natureza;Física;Óptica Geométrica: Refração
+134;Ciências da Natureza;Física;Termologia: Calor sensível e calor latente
+135;Ciências da Natureza;Física;Termologia: Ciclo de Carnot
+136;Ciências da Natureza;Física;Termologia: Dilatação e contração térmica
+137;Ciências da Natureza;Física;Termologia: Gases ideais
+138;Ciências da Natureza;Física;Termologia: Leis da Termodinâmica
+139;Ciências da Natureza;Física;Termologia: Máquinas térmicas
+140;Ciências da Natureza;Física;Termologia: Temperatura e calor
+141;Ciências da Natureza;Química;Acidez e basicidade
+142;Ciências da Natureza;Química;Ácidos graxos, esterificação e transesterificação
+143;Ciências da Natureza;Química;Atomística
+144;Ciências da Natureza;Química;Balanceamento de equações
+145;Ciências da Natureza;Química;Camada de ozônio
+146;Ciências da Natureza;Química;Chuva ácida
+147;Ciências da Natureza;Química;Cinética química (catalisadores, velocidade de reação)
+148;Ciências da Natureza;Química;Combustíveis fósseis
+149;Ciências da Natureza;Química;Efeito estufa
+150;Ciências da Natureza;Química;Eletroquímica (pilhas, eletrólise, corrosão de metais, oxirredução)
+151;Ciências da Natureza;Química;Energia solar
+152;Ciências da Natureza;Química;Equilíbrio químico
+153;Ciências da Natureza;Química;Estados físicos e propriedades da matéria
+154;Ciências da Natureza;Química;Estequiometria
+155;Ciências da Natureza;Química;Fisicoquímica
+156;Ciências da Natureza;Química;Funções (ácidos, bases, sais e óxidos)
+157;Ciências da Natureza;Química;Funções orgânicas
+158;Ciências da Natureza;Química;Gases
+159;Ciências da Natureza;Química;Geometria molecular
+160;Ciências da Natureza;Química;Isomeria
+161;Ciências da Natureza;Química;Ligações químicas
+162;Ciências da Natureza;Química;Ligações químicas e alotropia
+163;Ciências da Natureza;Química;Massa atômica, mol e massa molar
+164;Ciências da Natureza;Química;Modelos atômicos
+165;Ciências da Natureza;Química;Nomenclatura
+166;Ciências da Natureza;Química;Polaridade e interações intermoleculares
+167;Ciências da Natureza;Química;Polímeros
+168;Ciências da Natureza;Química;Poluição e preservação
+169;Ciências da Natureza;Química;Propriedades coligativas
+170;Ciências da Natureza;Química;Química Ambiental
+171;Ciências da Natureza;Química;Química Geral
+172;Ciências da Natureza;Química;Química Inorgânica
+173;Ciências da Natureza;Química;Química Orgânica
+174;Ciências da Natureza;Química;Química verde
+175;Ciências da Natureza;Química;Radioatividade (tipos de radiação, tempo de meia-vida, fusão e fissão nuclear)
+176;Ciências da Natureza;Química;Reações inorgânicas
+177;Ciências da Natureza;Química;Reações orgânicas
+178;Ciências da Natureza;Química;Separação de misturas
+179;Ciências da Natureza;Química;Soluções (concentração, molaridade, diluição, titulação)
+180;Ciências da Natureza;Química;Tabela periódica
+181;Ciências da Natureza;Química;Termoquímica (entalpia, reações, Lei de Hess)
+182;Ciências da Natureza;Química;Transformações físicas e químicas
+183;Ciências Humanas;Filosofia;Clássicos Gregos: Aristóteles: lógica, política, ética e teoria das causas
+184;Ciências Humanas;Filosofia;Clássicos Gregos: Platão: teoria das ideias e mundo sensível x inteligível
+185;Ciências Humanas;Filosofia;Clássicos Gregos: Sócrates: ética e método socrático
+186;Ciências Humanas;Filosofia;Filosofia Helenística: Ceticismo: questionamento do conhecimento
+187;Ciências Humanas;Filosofia;Filosofia Helenística: Epicurismo: busca pela felicidade e ausência de dor
+188;Ciências Humanas;Filosofia;Filosofia Helenística: Estoicismo: virtude e controle das emoções
+189;Ciências Humanas;Filosofia;Filosofia Medieval: Escolástica (São Tomás de Aquino): síntese entre fé cristã e filosofia aristotélica
+190;Ciências Humanas;Filosofia;Filosofia Medieval: Patrística (Santo Agostinho): fé e razão
+191;Ciências Humanas;Filosofia;Filosofia Moderna: Contratualismo (Hobbes, Locke, Rousseau): teorias do Estado e contrato social
+192;Ciências Humanas;Filosofia;Filosofia Moderna: Empirismo (John Locke, David Hume): experiência como fonte do conhecimento
+193;Ciências Humanas;Filosofia;"Filosofia Moderna: Racionalismo (René Descartes): ""Penso, logo existo."""
+194;Ciências Humanas;Filosofia;Pré-Socráticos: Demócrito: atomismo
+195;Ciências Humanas;Filosofia;Pré-Socráticos: Heráclito e Parmênides: mudança e permanência
+196;Ciências Humanas;Filosofia;Pré-Socráticos: Tales de Mileto, Anaximandro, Anaxímenes: busca pelo princípio fundamental (arché)
+197;Ciências Humanas;Geografia;Geografia do Brasil: Agricultura
+198;Ciências Humanas;Geografia;Geografia do Brasil: Biogeografia
+199;Ciências Humanas;Geografia;Geografia do Brasil: Climatologia
+200;Ciências Humanas;Geografia;Geografia do Brasil: Combustíveis fósseis e biocombustíveis
+201;Ciências Humanas;Geografia;Geografia do Brasil: Comércio externo
+202;Ciências Humanas;Geografia;Geografia do Brasil: Demografia
+203;Ciências Humanas;Geografia;Geografia do Brasil: Domínios morfoclimáticos
+204;Ciências Humanas;Geografia;Geografia do Brasil: Energia elétrica
+205;Ciências Humanas;Geografia;Geografia do Brasil: Estrutura étnica e fluxos migratórios
+206;Ciências Humanas;Geografia;Geografia do Brasil: Geologia e geomorfologia
+207;Ciências Humanas;Geografia;Geografia do Brasil: Hidrogeografia do Brasil
+208;Ciências Humanas;Geografia;Geografia do Brasil: Indústria
+209;Ciências Humanas;Geografia;Geografia do Brasil: Matriz energética brasileira
+210;Ciências Humanas;Geografia;Geografia do Brasil: Pedologia
+211;Ciências Humanas;Geografia;Geografia do Brasil: Políticas ambientais brasileiras
+212;Ciências Humanas;Geografia;Geografia do Brasil: Produção mineral
+213;Ciências Humanas;Geografia;Geografia do Brasil: Relevo
+214;Ciências Humanas;Geografia;Geografia do Brasil: Transportes
+215;Ciências Humanas;Geografia;Geografia do Brasil: Urbanização
+216;Ciências Humanas;Geografia;Geografia Geral: África
+217;Ciências Humanas;Geografia;Geografia Geral: Agricultura mundial
+218;Ciências Humanas;Geografia;Geografia Geral: Biogeografia mundial
+219;Ciências Humanas;Geografia;Geografia Geral: Blocos econômicos
+220;Ciências Humanas;Geografia;Geografia Geral: Cartografia
+221;Ciências Humanas;Geografia;Geografia Geral: Clima
+222;Ciências Humanas;Geografia;Geografia Geral: Conflitos no mundo árabe
+223;Ciências Humanas;Geografia;Geografia Geral: Coordenadas geográficas
+224;Ciências Humanas;Geografia;Geografia Geral: Desigualdades globais
+225;Ciências Humanas;Geografia;Geografia Geral: Fuso horário
+226;Ciências Humanas;Geografia;Geografia Geral: Geo economia mundial
+227;Ciências Humanas;Geografia;Geografia Geral: Geomorfologia mundial
+228;Ciências Humanas;Geografia;Geografia Geral: Geopolítica ambiental
+229;Ciências Humanas;Geografia;Geografia Geral: Geopolítica mundial
+230;Ciências Humanas;Geografia;Geografia Geral: Globalização e processos econômicos atuais
+231;Ciências Humanas;Geografia;Geografia Geral: Hidrogeografia mundial
+232;Ciências Humanas;Geografia;Geografia Geral: Indústria mundial
+233;Ciências Humanas;Geografia;Geografia Geral: Meio ambiente
+234;Ciências Humanas;Geografia;Geografia Geral: Mobilidade populacional
+235;Ciências Humanas;Geografia;Geografia Geral: Movimentos da Terra
+236;Ciências Humanas;Geografia;Geografia Geral: Oriente Médio
+237;Ciências Humanas;Geografia;Geografia Geral: Questão da Palestina
+238;Ciências Humanas;Geografia;Geografia Geral: Terrorismo
+239;Ciências Humanas;Geografia;Geografia Geral: União Europeia
+240;Ciências Humanas;História;Absolutismo
+241;Ciências Humanas;História;Alta Idade Média
+242;Ciências Humanas;História;América Espanhola
+243;Ciências Humanas;História;América Latina no século XX
+244;Ciências Humanas;História;América no século XIX
+245;Ciências Humanas;História;Baixa Idade Média
+246;Ciências Humanas;História;Belle Époque
+247;Ciências Humanas;História;Descolonização Afroasiática
+248;Ciências Humanas;História;Europa no século XIX
+249;Ciências Humanas;História;Feudalismo
+250;Ciências Humanas;História;Fim da Guerra Fria
+251;Ciências Humanas;História;Grécia
+252;Ciências Humanas;História;Guerra Fria
+253;Ciências Humanas;História;Iluminismo
+254;Ciências Humanas;História;Imperialismo
+255;Ciências Humanas;História;Introdução à história
+256;Ciências Humanas;História;Nazismo
+257;Ciências Humanas;História;Períodos Entre Guerras (19181939)
+258;Ciências Humanas;História;Primeira Globalização
+259;Ciências Humanas;História;Primeira Guerra Mundial (19141918)
+260;Ciências Humanas;História;Primeiras civilizações
+261;Ciências Humanas;História;Reforma Religiosa
+262;Ciências Humanas;História;Renascimento cultural e urbano
+263;Ciências Humanas;História;Revolução Francesa
+264;Ciências Humanas;História;Revolução Industrial
+265;Ciências Humanas;História;Roma
+266;Ciências Humanas;História;Segunda Guerra Mundial (19391945)
+267;Ciências Humanas;Sociologia;Auguste Comte: positivismo e lei dos três estados
+268;Ciências Humanas;Sociologia;Cultura de massa, consumismo e alienação
+269;Ciências Humanas;Sociologia;Desigualdades de gênero, raça e classe
+270;Ciências Humanas;Sociologia;Émile Durkheim: divisão do trabalho social, suicídio e coesão social
+271;Ciências Humanas;Sociologia;Émile Durkheim: fato social e solidariedade
+272;Ciências Humanas;Sociologia;Formação da sociedade brasileira (Gilberto Freyre, Sérgio Buarque de Holanda)
+273;Ciências Humanas;Sociologia;Fundamentos da Sociologia
+274;Ciências Humanas;Sociologia;Globalização e suas consequências sociais
+275;Ciências Humanas;Sociologia;Karl Marx: materialismo histórico, mais-valia, luta de classes
+276;Ciências Humanas;Sociologia;Max Weber: ação social, ética protestante e o espírito do capitalismo
+277;Ciências Humanas;Sociologia;Movimentos sociais e cidadania
+278;Ciências Humanas;Sociologia;Pobreza, desigualdade e classes sociais (Celso Furtado, Darcy Ribeiro)
+279;Ciências Humanas;Sociologia;Raça e etnicidade no Brasil (Florestan Fernandes)
+280;Ciências Humanas;Sociologia;Surgimento da Sociologia como ciência
+281;Linguagens;Artes;Artes
+282;Linguagens;Inglês ou Espanhol;Espanhol
+283;Linguagens;Inglês ou Espanhol;Inglês
+284;Linguagens;Literatura;Barroco: Gregório de Matos e o conflito espiritual
+285;Linguagens;Literatura;Humanismo: poesia de transição e crônicas históricas
+286;Linguagens;Literatura;Literatura contemporânea: temas urbanos, existenciais e sociais
+287;Linguagens;Literatura;Modernismo: Semana de Arte Moderna, fases modernistas e rupturas literárias
+288;Linguagens;Literatura;Naturalismo: abordagem científica e determinista da realidade
+289;Linguagens;Literatura;Neoclassicismo: literatura árcade e a idealização da natureza
+290;Linguagens;Literatura;Parnasianismo: valorização da forma e rigor estético
+291;Linguagens;Literatura;Realismo: crítica social e psicológica com Machado de Assis
+292;Linguagens;Literatura;Renascimento: Luís de Camões e sua influência na epopeia portuguesa
+293;Linguagens;Literatura;Romantismo: gerações românticas na poesia e prosa nacional
+294;Linguagens;Literatura;Simbolismo: musicalidade, subjetivismo e transcendência
+295;Linguagens;Literatura;Trovadorismo: cantigas de amor, amigo e escárnio
+296;Linguagens;Português;Classes gramaticais: substantivo, adjetivo, verbo, pronome, advérbio, conjunção e preposição
+297;Linguagens;Português;Coesão e coerência: conectores, relações de causa consequência e progressão textual
+298;Linguagens;Português;Concordância verbal e nominal: regras e exceções mais recorrentes no ENEM
+299;Linguagens;Português;Crase: identificação de casos obrigatórios, facultativos e proibição
+300;Linguagens;Português;Estrutura da palavra: processos de formação e construção de palavras
+301;Linguagens;Português;Figuras de linguagem: metáfora, metonímia, antítese, ironia, eufemismo, entre outras
+302;Linguagens;Português;Gêneros textuais: artigos de opinião, crônicas, reportagens e resenhas
+303;Linguagens;Português;Pontuação: funções da vírgula, ponto e conectores textuais
+304;Linguagens;Português;Regência verbal e nominal: análise de verbos e preposições
+305;Linguagens;Português;Variação linguística: formal, informal, regionalismos e contextos históricos
+306;Matemática;Matemática;Áreas de Figuras Planas
+307;Matemática;Matemática;Circunferências
+308;Matemática;Matemática;Conjuntos
+309;Matemática;Matemática;Determinantes
+310;Matemática;Matemática;Discussão de Sistemas Lineares
+311;Matemática;Matemática;Equações de 1º Grau
+312;Matemática;Matemática;Equações de 2º Grau
+313;Matemática;Matemática;Escala
+314;Matemática;Matemática;Estatísticas: Médias
+315;Matemática;Matemática;Exponencial e Logaritmos
+316;Matemática;Matemática;Funções
+317;Matemática;Matemática;Funções Trigonométricas
+318;Matemática;Matemática;Geometria Analítica
+319;Matemática;Matemática;Geometria Espacial
+320;Matemática;Matemática;Geometria Plana: Triângulos
+321;Matemática;Matemática;Igualdade e Desigualdade
+322;Matemática;Matemática;Módulos
+323;Matemática;Matemática;Números Complexos
+324;Matemática;Matemática;Operações Básicas
+325;Matemática;Matemática;Polígonos
+326;Matemática;Matemática;Polinômios e Equações Polinomiais
+327;Matemática;Matemática;Porcentagem
+328;Matemática;Matemática;Potências e Radiciação
+329;Matemática;Matemática;Probabilidade
+330;Matemática;Matemática;Progressão Aritmética (PA)
+331;Matemática;Matemática;Progressão Geométrica (PG)
+332;Matemática;Matemática;Razão e Proporção
+333;Matemática;Matemática;Regra de Três (Simples e Composta)
+334;Matemática;Matemática;Semelhanças de Triângulos
+335;Matemática;Matemática;Sequências
+336;Matemática;Matemática;Simetrias
+337;Matemática;Matemática;Sistemas de Equações
+338;Matemática;Matemática;Tabelas e Matrizes
+339;Matemática;Matemática;Tabelas, Gráficos e Projeção Ortogonal
+340;Matemática;Matemática;Técnica de Contagem: Análise e Combinatória
+341;Matemática;Matemática;Triângulos Retângulo
+342;Matemática;Matemática;Trigonometria
+343;Matemática;Matemática;Visualização Espacial

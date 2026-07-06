@@ -1,0 +1,423 @@
+# FattoshoCSV - Bancas e Taxonomias
+
+Gerado em: 24/06/2026 01:55
+
+## Bancas e aplica??es
+- **ACAFE**: 2026
+- **Autoral**: (sem aplica??o)
+- **ENCCEJA**: 2024
+- **ENEM**: 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2011, 2010, 2009
+- **FUVEST**: 2026, 2025, 2024, 2023, 2022
+- **Nivelamento**: (sem aplica??o)
+- **UERJ**: 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014
+- **UFJF - PISM**: 2026
+- **UFU**: 2025
+- **UNB_CEBRASPE_PAS**: 2024
+- **UNICAMP**: 2024, 2023, 2022, 2021, 2020
+- **VUNESP**: 2023
+
+## Taxonomias
+Formato: Categoria > Subcategoria > Assunto
+
+### Ciências Humanas (4 subcategorias, 98 assuntos)
+#### Filosofia
+- Clássicos Gregos: Aristóteles: lógica, política, ética e teoria das causas
+- Clássicos Gregos: Platão: teoria das ideias e mundo sensível x inteligível
+- Clássicos Gregos: Sócrates: ética e método socrático
+- Filosofia Helenística: Ceticismo: questionamento do conhecimento
+- Filosofia Helenística: Epicurismo: busca pela felicidade e ausência de dor
+- Filosofia Helenística: Estoicismo: virtude e controle das emoções
+- Filosofia Medieval: Escolástica (São Tomás de Aquino): síntese entre fé cristã e filosofia aristotélica
+- Filosofia Medieval: Patrística (Santo Agostinho): fé e razão
+- Filosofia Moderna: Contratualismo (Hobbes, Locke, Rousseau): teorias do Estado e contrato social
+- Filosofia Moderna: Empirismo (John Locke, David Hume): experiência como fonte do conhecimento
+- Filosofia Moderna: Racionalismo (René Descartes): "Penso, logo existo."
+- Pré-Socráticos: Demócrito: atomismo
+- Pré-Socráticos: Heráclito e Parmênides: mudança e permanência
+- Pré-Socráticos: Tales de Mileto, Anaximandro, Anaxímenes: busca pelo princípio fundamental (arché)
+#### Geografia
+- Geografia Geral: Agricultura mundial
+- Geografia Geral: Biogeografia mundial
+- Geografia Geral: Blocos econômicos
+- Geografia Geral: Cartografia
+- Geografia Geral: Clima
+- Geografia Geral: Conflitos no mundo árabe
+- Geografia Geral: Coordenadas geográficas
+- Geografia Geral: Desigualdades globais
+- Geografia Geral: Fuso horário
+- Geografia Geral: Geo economia mundial
+- Geografia Geral: Geomorfologia mundial
+- Geografia Geral: Geopolítica ambiental
+- Geografia Geral: Geopolítica mundial
+- Geografia Geral: Globalização e processos econômicos atuais
+- Geografia Geral: Hidrogeografia mundial
+- Geografia Geral: Indústria mundial
+- Geografia Geral: Meio ambiente
+- Geografia Geral: Mobilidade populacional
+- Geografia Geral: Movimentos da Terra
+- Geografia Geral: Oriente Médio
+- Geografia Geral: Questão da Palestina
+- Geografia Geral: Terrorismo
+- Geografia Geral: União Europeia
+- Geografia Geral: África
+- Geografia do Brasil: Agricultura
+- Geografia do Brasil: Biogeografia
+- Geografia do Brasil: Climatologia
+- Geografia do Brasil: Combustíveis fósseis e biocombustíveis
+- Geografia do Brasil: Comércio externo
+- Geografia do Brasil: Demografia
+- Geografia do Brasil: Domínios morfoclimáticos
+- Geografia do Brasil: Energia elétrica
+- Geografia do Brasil: Estrutura étnica e fluxos migratórios
+- Geografia do Brasil: Geologia e geomorfologia
+- Geografia do Brasil: Hidrogeografia do Brasil
+- Geografia do Brasil: Indústria
+- Geografia do Brasil: Matriz energética brasileira
+- Geografia do Brasil: Pedologia
+- Geografia do Brasil: Políticas ambientais brasileiras
+- Geografia do Brasil: Produção mineral
+- Geografia do Brasil: Relevo
+- Geografia do Brasil: Transportes
+- Geografia do Brasil: Urbanização
+#### História
+- Absolutismo
+- Alta Idade Média
+- América Espanhola
+- América Latina no século XX
+- América no século XIX
+- Baixa Idade Média
+- Belle Époque
+- Descolonização Afroasiática
+- Europa no século XIX
+- Feudalismo
+- Fim da Guerra Fria
+- Grécia
+- Guerra Fria
+- Iluminismo
+- Imperialismo
+- Introdução à história
+- Nazismo
+- Períodos Entre Guerras (19181939)
+- Primeira Globalização
+- Primeira Guerra Mundial (19141918)
+- Primeiras civilizações
+- Reforma Religiosa
+- Renascimento cultural e urbano
+- Revolução Francesa
+- Revolução Industrial
+- Roma
+- Segunda Guerra Mundial (19391945)
+#### Sociologia
+- Auguste Comte: positivismo e lei dos três estados
+- Cultura de massa, consumismo e alienação
+- Desigualdades de gênero, raça e classe
+- Formação da sociedade brasileira (Gilberto Freyre, Sérgio Buarque de Holanda)
+- Fundamentos da Sociologia
+- Globalização e suas consequências sociais
+- Karl Marx: materialismo histórico, mais-valia, luta de classes
+- Max Weber: ação social, ética protestante e o espírito do capitalismo
+- Movimentos sociais e cidadania
+- Pobreza, desigualdade e classes sociais (Celso Furtado, Darcy Ribeiro)
+- Raça e etnicidade no Brasil (Florestan Fernandes)
+- Surgimento da Sociologia como ciência
+- Émile Durkheim: divisão do trabalho social, suicídio e coesão social
+- Émile Durkheim: fato social e solidariedade
+
+### Ciências da Natureza (3 subcategorias, 182 assuntos)
+#### Biologia
+- Citologia: Bioenergética
+- Citologia: Composição química celular: compostos inorgânicos, carboidratos, lipídios e proteínas (função estrutural)
+- Citologia: Célula: estrutura e composição
+- Citologia: Fermentação
+- Citologia: Fotossíntese
+- Citologia: Membrana celular e citoplasma
+- Citologia: Origem da vida
+- Citologia: Proteínas e enzimas
+- Citologia: Quimiossíntese
+- Citologia: Respiração celular
+- Ecologia: Biomas e preservação ambiental
+- Ecologia: Ciclos biogeoquímicos (Ciclo da água)
+- Ecologia: Espécies invasoras e controle biológico
+- Ecologia: Eutrofização e biomagnificação
+- Ecologia: Fluxo de energia e matéria
+- Ecologia: Poluição (Aquecimento global, POPs, biorremediação, água e ar)
+- Ecologia: Populações
+- Ecologia: Relações ecológicas
+- Ecologia: Sucessão ecológica
+- Evolução: Construção histórica e mecanismos
+- Evolução: Darwinismo, neodarwinismo, especiação, lamarquismo
+- Evolução: Evolução biológica
+- Evolução: Fungos
+- Evolução: Monera
+- Evolução: Protistas
+- Evolução: Reinos
+- Evolução: Teorias da evolução
+- Evolução: Vegetal
+- Fisiologia Animal: Coração e vasos sanguíneos
+- Fisiologia Animal: Digestório
+- Fisiologia Animal: Embriologia
+- Fisiologia Animal: Endócrino
+- Fisiologia Animal: Excretor
+- Fisiologia Animal: Histologia
+- Fisiologia Animal: Locomotor
+- Fisiologia Animal: Nervoso
+- Fisiologia Animal: Reprodutivo
+- Fisiologia Animal: Respiratório
+- Fisiologia Animal: Sangue e imunologia
+- Fisiologia Animal: Sistemas
+- Fisiologia Animal: Tecido Sanguíneo
+- Fisiologia Animal: Tecido conjuntivo ósseo e cartilaginoso
+- Fisiologia Animal: Tecido epitelial de revestimento
+- Fisiologia Animal: Tecido linfático
+- Fisiologia Animal: Tecido muscular
+- Fisiologia Animal: Tecido nervoso
+- Fisiologia Vegetal: Briófitas, pteridófitas, gimnospermas, angiospermas
+- Fisiologia Vegetal: Fisiologia Vegetal
+- Fisiologia Vegetal: Fungos, algas e ciclos de vida
+- Fisiologia Vegetal: Histologia e morfologia vegetal
+- Fisiologia Vegetal: Hormônios vegetais
+- Fisiologia Vegetal: Morfofisiologia (caules, folhas)
+- Fisiologia Vegetal: Sistemas de transporte (floema e xilema)
+- Fisiologia Vegetal: Transpiração e reposição de água
+- Genética: Alelos múltiplos e herança dos grupos sanguíneos humanos
+- Genética: Código genético
+- Genética: DNA, síntese proteica e regulação gênica
+- Genética: Engenharia genética
+- Genética: Genética molecular
+- Genética: Herança sexual
+- Genética: Interação gênica e ligação gênica
+- Genética: Leis de Mendel
+- Genética: Mutações gênicas
+- Zoologia: Classificação biológica
+- Zoologia: Equinodermos, peixes e cordados
+- Zoologia: Moluscos, anelídeos, artrópodes
+- Zoologia: Nomenclatura científica e noções filogenéticas
+- Zoologia: Poríferos, cnidários, platelmintos, nematelmintos
+- Zoologia: Protozoários e protozooses
+#### Física
+- Cinemática: Aceleração vetorial
+- Cinemática: Composição de movimentos
+- Cinemática: Dinâmica
+- Cinemática: Grandezas físicas
+- Cinemática: Movimento circular
+- Cinemática: Movimento uniforme
+- Cinemática: Movimento uniformemente variado
+- Cinemática: Operações com vetores
+- Cinemática: Velocidade vetorial
+- Dinâmica Energética: Colisões
+- Dinâmica Energética: Equivalência massa-energia
+- Dinâmica Energética: Impulso e quantidade de movimento
+- Dinâmica Energética: Obtenção de energia elétrica
+- Dinâmica Energética: Potência, máquina e rendimento
+- Dinâmica Energética: Quedas dágua
+- Dinâmica Energética: Reatores nucleares
+- Dinâmica Energética: Sistemas conservativos e não conservativos
+- Dinâmica Energética: Sistemas isolados e conservação da quantidade de movimento
+- Dinâmica Energética: Teorema de energia cinética
+- Dinâmica Energética: Teorema de energia potencial
+- Dinâmica Energética: Trabalho de uma força
+- Eletromagnetismo: Campo magnético devido a ímãs
+- Eletromagnetismo: Campo magnético devido à corrente
+- Eletromagnetismo: Campo magnético terrestre
+- Eletromagnetismo: Espira
+- Eletromagnetismo: Fio reto
+- Eletromagnetismo: Força magnética
+- Eletromagnetismo: Indução eletromagnética (Lei de Lenz)
+- Eletromagnetismo: Ímãs
+- Eletrostática e Eletricidade: Campo elétrico
+- Eletrostática e Eletricidade: Capacitores
+- Eletrostática e Eletricidade: Corrente elétrica
+- Eletrostática e Eletricidade: Dinâmica das cargas elétricas
+- Eletrostática e Eletricidade: Eletrodinâmica (Leis de Kirchhoff)
+- Eletrostática e Eletricidade: Energia potencial e potencial elétrico
+- Eletrostática e Eletricidade: Força elétrica (Lei de Coulomb)
+- Eletrostática e Eletricidade: Potência elétrica
+- Eletrostática e Eletricidade: Processos de eletrização
+- Eletrostática e Eletricidade: Resistores, medidores elétricos, geradores e receptores
+- Estática: Estática dos corpos sólidos
+- Estática: Hidrostática
+- Força: Balística
+- Força: Força resultante
+- Força: Leis da gravitação
+- Força: Leis de Newton
+- Força: Movimento circular
+- Força: Plano inclinado
+- Força: Sistemas de corpos interagindo e elementos de transmissores de força
+- Força: Tipos
+- Força: Órbitas
+- Ondulatória: Difração
+- Ondulatória: Equação fundamental
+- Ondulatória: Fenômenos ondulatórios
+- Ondulatória: Ondas eletromagnéticas
+- Ondulatória: Polarização
+- Ondulatória: Reflexão, eco, reverberação e refração de ondas
+- Ondulatória: Refração e reflexão de cordas
+- Ondulatória: Ressonância
+- Ondulatória: Som
+- Termologia: Calor sensível e calor latente
+- Termologia: Ciclo de Carnot
+- Termologia: Dilatação e contração térmica
+- Termologia: Gases ideais
+- Termologia: Leis da Termodinâmica
+- Termologia: Máquinas térmicas
+- Termologia: Temperatura e calor
+- Óptica Geométrica: Fundamentos
+- Óptica Geométrica: Lentes esféricas
+- Óptica Geométrica: Reflexão
+- Óptica Geométrica: Refração
+- Óptica Geométrica: Óptica da visão
+#### Química
+- Acidez e basicidade
+- Atomística
+- Balanceamento de equações
+- Camada de ozônio
+- Chuva ácida
+- Cinética química (catalisadores, velocidade de reação)
+- Combustíveis fósseis
+- Efeito estufa
+- Eletroquímica (pilhas, eletrólise, corrosão de metais, oxirredução)
+- Energia solar
+- Equilíbrio químico
+- Estados físicos e propriedades da matéria
+- Estequiometria
+- Fisicoquímica
+- Funções (ácidos, bases, sais e óxidos)
+- Funções orgânicas
+- Gases
+- Geometria molecular
+- Isomeria
+- Ligações químicas
+- Ligações químicas e alotropia
+- Massa atômica, mol e massa molar
+- Modelos atômicos
+- Nomenclatura
+- Polaridade e interações intermoleculares
+- Poluição e preservação
+- Polímeros
+- Propriedades coligativas
+- Química Ambiental
+- Química Geral
+- Química Inorgânica
+- Química Orgânica
+- Química verde
+- Radioatividade (tipos de radiação, tempo de meia-vida, fusão e fissão nuclear)
+- Reações inorgânicas
+- Reações orgânicas
+- Separação de misturas
+- Soluções (concentração, molaridade, diluição, titulação)
+- Tabela periódica
+- Termoquímica (entalpia, reações, Lei de Hess)
+- Transformações físicas e químicas
+- Ácidos graxos, esterificação e transesterificação
+
+### Linguagens (4 subcategorias, 25 assuntos)
+#### Artes
+- Artes
+#### Inglês ou Espanhol
+- Espanhol
+- Inglês
+#### Literatura
+- Barroco: Gregório de Matos e o conflito espiritual
+- Humanismo: poesia de transição e crônicas históricas
+- Literatura contemporânea: temas urbanos, existenciais e sociais
+- Modernismo: Semana de Arte Moderna, fases modernistas e rupturas literárias
+- Naturalismo: abordagem científica e determinista da realidade
+- Neoclassicismo: literatura árcade e a idealização da natureza
+- Parnasianismo: valorização da forma e rigor estético
+- Realismo: crítica social e psicológica com Machado de Assis
+- Renascimento: Luís de Camões e sua influência na epopeia portuguesa
+- Romantismo: gerações românticas na poesia e prosa nacional
+- Simbolismo: musicalidade, subjetivismo e transcendência
+- Trovadorismo: cantigas de amor, amigo e escárnio
+#### Português
+- Classes gramaticais: substantivo, adjetivo, verbo, pronome, advérbio, conjunção e preposição
+- Coesão e coerência: conectores, relações de causa consequência e progressão textual
+- Concordância verbal e nominal: regras e exceções mais recorrentes no ENEM
+- Crase: identificação de casos obrigatórios, facultativos e proibição
+- Estrutura da palavra: processos de formação e construção de palavras
+- Figuras de linguagem: metáfora, metonímia, antítese, ironia, eufemismo, entre outras
+- Gêneros textuais: artigos de opinião, crônicas, reportagens e resenhas
+- Pontuação: funções da vírgula, ponto e conectores textuais
+- Regência verbal e nominal: análise de verbos e preposições
+- Variação linguística: formal, informal, regionalismos e contextos históricos
+
+### Matemática (1 subcategorias, 38 assuntos)
+#### Matemática
+- Circunferências
+- Conjuntos
+- Determinantes
+- Discussão de Sistemas Lineares
+- Equações de 1º Grau
+- Equações de 2º Grau
+- Escala
+- Estatísticas: Médias
+- Exponencial e Logaritmos
+- Funções
+- Funções Trigonométricas
+- Geometria Analítica
+- Geometria Espacial
+- Geometria Plana: Triângulos
+- Igualdade e Desigualdade
+- Módulos
+- Números Complexos
+- Operações Básicas
+- Polinômios e Equações Polinomiais
+- Polígonos
+- Porcentagem
+- Potências e Radiciação
+- Probabilidade
+- Progressão Aritmética (PA)
+- Progressão Geométrica (PG)
+- Razão e Proporção
+- Regra de Três (Simples e Composta)
+- Semelhanças de Triângulos
+- Sequências
+- Simetrias
+- Sistemas de Equações
+- Tabelas e Matrizes
+- Tabelas, Gráficos e Projeção Ortogonal
+- Trigonometria
+- Triângulos Retângulo
+- Técnica de Contagem: Análise e Combinatória
+- Visualização Espacial
+- Áreas de Figuras Planas
+
+## Compet?ncias e habilidades
+
+### Ciências Humanas
+- **Competência 1**: H1, H2, H3, H4, H5
+- **Competência 2**: H6, H7, H8, H9, H10
+- **Competência 3**: H11, H12, H13, H14, H15
+- **Competência 4**: H16, H17, H18, H19, H20
+- **Competência 5**: H21, H22, H23, H24, H25
+- **Competência 6**: H26, H27, H28, H29, H30
+
+### Ciências da Natureza
+- **Competência 1**: H1, H2, H3, H4
+- **Competência 2**: H5, H6, H7
+- **Competência 3**: H8, H9, H10, H11, H12
+- **Competência 4**: H13, H14, H15, H16
+- **Competência 5**: H17, H18, H19
+- **Competência 6**: H20, H21, H22, H23
+- **Competência 7**: H24, H25, H26, H27
+- **Competência 8**: H28, H29, H30
+
+### Linguagens
+- **Competência 1**: H1, H2, H3, H4
+- **Competência 2**: H5, H6, H7, H8
+- **Competência 3**: H9, H10, H11
+- **Competência 4**: H12, H13, H14
+- **Competência 5**: H15, H16, H17
+- **Competência 6**: H18, H19, H20
+- **Competência 7**: H21, H22, H23, H24
+- **Competência 8**: H25, H26, H27
+- **Competência 9**: H28, H29, H30
+
+### Matemática
+- **Competência 1**: H1, H2, H3, H4, H5
+- **Competência 2**: H6, H7, H8, H9
+- **Competência 3**: H10, H11, H12, H13, H14
+- **Competência 4**: H15, H16, H17, H18
+- **Competência 5**: H19, H20, H21, H22, H23
+- **Competência 6**: H24, H25, H26
+- **Competência 7**: H27, H28, H29, H30

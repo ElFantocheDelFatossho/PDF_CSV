@@ -1,0 +1,122 @@
+{
+  "banca": "FUVEST",
+  "aliases": [
+    "Fuvest",
+    "Fundacao Universitaria para o Vestibular"
+  ],
+  "status": "treinamento_inicial",
+  "questionMarkers": [
+    "Provas antigas: V.01 -, V.02 -, com prefixo da versao antes do numero.",
+    "FUVEST 2024: numero isolado em duas casas, como 01, 02, 03.",
+    "FUVEST 2026: numero entre chaves, como {01}, {02}, {03}; pode haver separador ##### apos a questao.",
+    "O numero visivel da questao deve virar o sufixo do codigo_questao, por exemplo questao 01 termina em Q01.",
+    "Codigos extraidos nesta prova: FV2026-Q01, FV2026-Q02, FV2026-Q03, FV2026-Q04, FV2026-Q05, FV2026-Q06, FV2026-Q08, FV2026-Q09, FV2026-Q10.",
+    "Questoes detectadas nas paginas 2, 3, 4, 5."
+  ],
+  "alternativeMarkers": [
+    "Provas antigas usam alternativas minusculas: a), b), c), d), e).",
+    "Provas recentes usam alternativas maiusculas entre parenteses: (A), (B), (C), (D), (E).",
+    "A prova usa alternativas A-E nas questoes objetivas."
+  ],
+  "textBaseRules": [
+    "Trechos iniciados por 'Texto para as questoes de 01 a 03' ou 'Texto para as questoes 04 e 05' sao texto-base compartilhado e devem ir em texto_complementar_html das questoes indicadas.",
+    "Fontes bibliograficas logo abaixo do texto-base pertencem ao texto-base.",
+    "Em lingua estrangeira, o bloco longo antes de 'Segundo o texto', 'De acordo com o texto' ou comando equivalente e texto-base.",
+    "Na FUVEST 2024, o bloco explicativo antes de 'Observe as imagens:' e a propria chamada 'Observe as imagens:' sao texto_complementar_html.",
+    "8 questao(oes) possuem texto-base/texto complementar; manter esse bloco junto da questao."
+  ],
+  "statementRules": [
+    "O enunciado e o comando que pede a resposta, normalmente depois do texto-base ou da imagem.",
+    "Nao incluir alternativas dentro do enunciado.",
+    "Blocos 'Note e adote' pertencem a questao imediatamente anterior quando aparecem antes do proximo numero.",
+    "Na questao 01 da FUVEST 2024, o enunciado comeca em 'As imagens representam aspectos paisagisticos...' e termina antes da alternativa (A)."
+  ],
+  "imageRules": [
+    "Imagem, grafico, mapa, foto ou diagrama entre o numero da questao e o comando pertence a essa questao.",
+    "Na FUVEST 2024 Q01, as tres imagens numeradas (1), (2) e (3) formam o bloco de imagem da questao; esse bloco deve virar imagem_url apos upload no Cloudinary.",
+    "Legenda e fonte imediatamente abaixo da imagem pertencem ao contexto da mesma questao.",
+    "Cabecalho, rodape, numero de pagina, logotipo da capa e separadores nao sao imagem da questao.",
+    "Se uma questao tiver mais de uma imagem, agrupar tudo em uma unica imagem antes do Cloudinary.",
+    "Ignorar logos, cabecalhos, rodapes e marcas repetidas da prova."
+  ],
+  "layoutRules": [
+    "Ler por colunas quando houver duas colunas: coluna esquerda de cima para baixo, depois coluna direita.",
+    "Nao misturar texto-base, imagem ou alternativas de questoes vizinhas.",
+    "Paginas de instrucoes/capa nao contem questoes para exportar.",
+    "No PDF de 2026, o caractere ¬ aparece como separador artificial; trate como espaco comum.",
+    "19 asset(s) ficaram sem dono seguro; exigir revisao antes de associar a questao.",
+    "Nao misturar imagem, texto-base ou alternativas de questoes vizinhas."
+  ],
+  "examples": [
+    "FUVEST_2000: 'Texto para as questoes de 01 a 03' seguido de V.01, V.02, V.03; alternativas a)-e).",
+    "FUVEST_2024 Q01: numero '01'; texto complementar ate 'Observe as imagens:'; imagem com (1), (2), (3); enunciado em 'As imagens representam...'; alternativas (A)-(E).",
+    "FUVEST_2026: questoes aparecem como {01}; separador ##### marca fim de questao em muitas paginas.",
+    "PDF FUVEST_2026_FUVEST2026_FASE1_PROVA_V1.pdf: banca revisada como FUVEST; 9 questoes detectadas; 19 imagens sem dono seguro; amostras FV2026-Q01, FV2026-Q02, FV2026-Q03, FV2026-Q04, FV2026-Q05, FV2026-Q06, FV2026-Q08, FV2026-Q09, FV2026-Q10"
+  ],
+  "learnedInsights": [
+    "Aprendi 9 questao(oes) para FUVEST.",
+    "Nao detectei imagem segura em questoes desta execucao.",
+    "Detectei 8 texto(s)-base para preservar junto das questoes.",
+    "19 imagem(ns) ficaram sem dono seguro e nao devem ser usadas por chute.",
+    "O aprendizado e opcional: revisar a banca nao bloqueia salvar ou baixar o CSV."
+  ],
+  "visualExamples": [
+    {
+      "id": "fuvest2024-q01-numero",
+      "role": "numero_questao",
+      "label": "FUVEST 2024 Q01 - numero",
+      "notes": "O numero isolado 01 identifica a questao e deve gerar codigo terminado em Q01.",
+      "filename": "fuvest2024_q01_numero.png",
+      "url": "/api/banca-patterns/FUVEST/images/fuvest2024_q01_numero.png",
+      "mimeType": "image/png",
+      "size": 840,
+      "createdAt": "2026-07-03T00:00:00.000Z"
+    },
+    {
+      "id": "fuvest2024-q01-texto-complementar",
+      "role": "texto_complementar",
+      "label": "FUVEST 2024 Q01 - texto complementar",
+      "notes": "Bloco antes da imagem, incluindo Observe as imagens:, entra em texto_complementar_html.",
+      "filename": "fuvest2024_q01_texto_complementar.png",
+      "url": "/api/banca-patterns/FUVEST/images/fuvest2024_q01_texto_complementar.png",
+      "mimeType": "image/png",
+      "size": 53700,
+      "createdAt": "2026-07-03T00:00:00.000Z"
+    },
+    {
+      "id": "fuvest2024-q01-imagem-cloudinary",
+      "role": "imagem_cloudinary",
+      "label": "FUVEST 2024 Q01 - imagens (1), (2), (3)",
+      "notes": "Bloco visual da questao; deve ser recortado e enviado ao Cloudinary para preencher imagem_url.",
+      "filename": "fuvest2024_q01_imagem_cloudinary.png",
+      "url": "/api/banca-patterns/FUVEST/images/fuvest2024_q01_imagem_cloudinary.png",
+      "mimeType": "image/png",
+      "size": 133579,
+      "createdAt": "2026-07-03T00:00:00.000Z"
+    },
+    {
+      "id": "fuvest2024-q01-enunciado",
+      "role": "enunciado",
+      "label": "FUVEST 2024 Q01 - enunciado",
+      "notes": "O comando comeca em As imagens representam... e fica no campo enunciado.",
+      "filename": "fuvest2024_q01_enunciado.png",
+      "url": "/api/banca-patterns/FUVEST/images/fuvest2024_q01_enunciado.png",
+      "mimeType": "image/png",
+      "size": 11127,
+      "createdAt": "2026-07-03T00:00:00.000Z"
+    },
+    {
+      "id": "fuvest2024-q01-alternativas",
+      "role": "alternativas",
+      "label": "FUVEST 2024 Q01 - alternativas",
+      "notes": "Alternativas aparecem como (A), (B), (C), (D), (E) e devem ser separadas nos campos alternativa_a ate alternativa_e.",
+      "filename": "fuvest2024_q01_alternativas.png",
+      "url": "/api/banca-patterns/FUVEST/images/fuvest2024_q01_alternativas.png",
+      "mimeType": "image/png",
+      "size": 12609,
+      "createdAt": "2026-07-03T00:00:00.000Z"
+    }
+  ],
+  "cropLearnings": [],
+  "updatedAt": "2026-07-06T00:37:30.071Z"
+}

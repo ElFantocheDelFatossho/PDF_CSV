@@ -1,0 +1,143 @@
+{
+  "cases": [
+    {
+      "id": "fuvest-auto-valid",
+      "banca_hint": "Fuvest",
+      "question_data": {
+        "banca": "Fuvest",
+        "codigo_questao": "FV2026-Q01",
+        "numero_original": "01",
+        "enunciado": "As imagens representam aspectos paisagisticos distintos. Assinale a alternativa correta.",
+        "texto_complementar": "Observe as imagens: contexto introdutorio curto.",
+        "alternativas": {
+          "A": "Alternativa A",
+          "B": "Alternativa B",
+          "C": "Alternativa C",
+          "D": "Alternativa D",
+          "E": "Alternativa E"
+        },
+        "tem_imagem": false,
+        "imagem_url": [],
+        "observacoes": "{01} #####",
+        "layout_column": 1,
+        "bbox": [
+          10,
+          10,
+          100,
+          100
+        ]
+      },
+      "expectations": {
+        "layout": "two_columns",
+        "min_layout_confidence": 85,
+        "status": "auto_valid",
+        "min_status_confidence": 90,
+        "max_duplicate_risk": 50
+      }
+    },
+    {
+      "id": "fuvest-image-review",
+      "banca_hint": "FUNDACAO UNIVERSITARIA PARA O VESTIBULAR",
+      "question_data": {
+        "banca": "FUVEST",
+        "codigo_questao": "FV2024-Q01",
+        "numero_original": "01",
+        "enunciado": "Observe as imagens e escolha a alternativa correta.",
+        "texto_complementar": "Observe as imagens:",
+        "alternativas": {
+          "A": "Alternativa A",
+          "B": "Alternativa B",
+          "C": "Alternativa C",
+          "D": "Alternativa D",
+          "E": "Alternativa E"
+        },
+        "tem_imagem": true,
+        "imagem_url": [],
+        "observacoes": "questao com bloco visual",
+        "layout_column": 1
+      },
+      "expectations": {
+        "status": "revisar_imagem",
+        "min_status_confidence": 90
+      }
+    },
+    {
+      "id": "unicamp-objective",
+      "banca_hint": "Unicamp",
+      "question_data": {
+        "banca": "Unicamp",
+        "codigo_questao": "UNCP2026-F1-Q13",
+        "numero_original": "13",
+        "enunciado": "Considere o experimento descrito e assinale a alternativa correta.",
+        "alternativas": {
+          "A": "Opcao A",
+          "B": "Opcao B",
+          "C": "Opcao C",
+          "D": "Opcao D"
+        },
+        "tem_imagem": false,
+        "imagem_url": [],
+        "observacoes": "Aprendido por recorte manual em UNCP2026-F1-Q01",
+        "layout_column": 0,
+        "bbox": [
+          0,
+          0,
+          90,
+          90
+        ]
+      },
+      "expectations": {
+        "layout": "two_columns",
+        "status": "auto_valid",
+        "min_status_confidence": 80
+      }
+    },
+    {
+      "id": "unicamp-duplicate-risk",
+      "banca_hint": "UNICAMP",
+      "question_data": {
+        "banca": "UNICAMP",
+        "codigo_questao": "UNCP2026-F1-Q14",
+        "numero_original": "14",
+        "enunciado": "Continuacao da questao anterior. Use o mesmo grafico para responder.",
+        "alternativas": {},
+        "tem_imagem": false,
+        "imagem_url": [],
+        "observacoes": "continua na proxima pagina"
+      },
+      "expectations": {
+        "status": "bloqueio_revisao",
+        "min_duplicate_risk": 85
+      }
+    },
+    {
+      "id": "uerj-alias-resolution",
+      "banca_hint": "  uerj2025  ",
+      "question_data": {
+        "banca": " uerj2025 ",
+        "codigo_questao": "UERJ2025-Q30",
+        "numero_original": "30",
+        "enunciado": "Analise o grafico e assinale a alternativa correta.",
+        "alternativas": {
+          "A": "Opcao A",
+          "B": "Opcao B",
+          "C": "Opcao C",
+          "D": "Opcao D",
+          "E": "Opcao E"
+        },
+        "tem_imagem": true,
+        "imagem_url": [
+          "https://example.test/uerj-q30.png"
+        ],
+        "observacoes": "Aprendido por recorte manual em UERJ2025-Q30",
+        "layout_column": 1
+      },
+      "expectations": {
+        "resolved_banca": "UERJ",
+        "layout": "visual_heavy_unknown_split",
+        "status": "auto_valid",
+        "min_status_confidence": 75
+      }
+    }
+  ]
+}

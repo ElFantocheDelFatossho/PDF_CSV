@@ -1,0 +1,112 @@
+{
+  "schema": "provas_ai.review_statuses.v1",
+  "statuses": {
+    "auto_valid": {
+      "label": "Auto validada",
+      "questionStatus": true,
+      "reviewStatus": false,
+      "readyForExport": false,
+      "critical": false,
+      "legacy": false
+    },
+    "needs_review": {
+      "label": "Precisa revisao",
+      "questionStatus": true,
+      "reviewStatus": false,
+      "readyForExport": false,
+      "critical": false,
+      "legacy": false
+    },
+    "invalid": {
+      "label": "Invalida",
+      "questionStatus": true,
+      "reviewStatus": false,
+      "readyForExport": false,
+      "critical": true,
+      "legacy": false
+    },
+    "bloqueio_revisao": {
+      "label": "Bloqueio de revisao",
+      "questionStatus": true,
+      "reviewStatus": true,
+      "readyForExport": false,
+      "critical": true,
+      "legacy": false
+    },
+    "codigo_duplicado": {
+      "label": "Codigo duplicado",
+      "questionStatus": true,
+      "reviewStatus": true,
+      "readyForExport": false,
+      "critical": true,
+      "legacy": false
+    },
+    "revisar_ia": {
+      "label": "Revisar IA",
+      "questionStatus": true,
+      "reviewStatus": true,
+      "readyForExport": false,
+      "critical": false,
+      "legacy": false
+    },
+    "revisar_imagem": {
+      "label": "Revisar imagem",
+      "questionStatus": true,
+      "reviewStatus": true,
+      "readyForExport": false,
+      "critical": false,
+      "legacy": false
+    },
+    "aprovada_pre_export": {
+      "label": "Aprovada pre-export",
+      "questionStatus": true,
+      "reviewStatus": true,
+      "readyForExport": true,
+      "critical": false,
+      "legacy": false
+    },
+    "aprovada_manual": {
+      "label": "Aprovada manual",
+      "questionStatus": true,
+      "reviewStatus": false,
+      "readyForExport": true,
+      "critical": false,
+      "legacy": false
+    },
+    "pronta_para_exportacao": {
+      "label": "Pronta para exportacao",
+      "questionStatus": true,
+      "reviewStatus": false,
+      "readyForExport": true,
+      "critical": false,
+      "legacy": false
+    },
+    "revisada": {
+      "label": "Revisada",
+      "questionStatus": true,
+      "reviewStatus": false,
+      "readyForExport": true,
+      "critical": false,
+      "legacy": false
+    },
+    "rejected": {
+      "label": "Rejeitada legada",
+      "questionStatus": true,
+      "reviewStatus": false,
+      "readyForExport": false,
+      "critical": true,
+      "legacy": true
+    }
+  },
+  "criticalIssuePrefixes": [
+    "enunciado_vazio",
+    "alternativas_obrigatorias_incompletas",
+    "texto_base_ausente",
+    "questao_fora_template_revisar",
+    "duplicata_ambigua_revisar",
+    "codigo_duplicado",
+    "status_validacao_desconhecido",
+    "imagem_sem_url_publica",
+    "imagem_sem_asset"
+  ]
+}

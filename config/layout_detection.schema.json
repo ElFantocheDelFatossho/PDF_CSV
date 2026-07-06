@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "provas_ai.layout_manifest.v1",
+  "title": "Provas AI Layout Manifest",
+  "type": "object",
+  "required": ["schema", "purpose", "rules", "summary", "assets"],
+  "properties": {
+    "schema": {
+      "const": "provas_ai.layout_manifest.v1"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "rules": {
+      "type": "object",
+      "required": ["version", "detectors", "native_images", "vector_layout_crops", "csv_mapping"],
+      "properties": {
+        "version": {
+          "type": "integer"
+        },
+        "detectors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "native_images": {
+          "type": "object"
+        },
+        "vector_layout_crops": {
+          "type": "object"
+        },
+        "csv_mapping": {
+          "type": "object"
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": ["total_assets", "by_kind", "cloudinary_uploaded", "upload_failed"],
+      "properties": {
+        "total_assets": {
+          "type": "integer"
+        },
+        "by_kind": {
+          "type": "object"
+        },
+        "cloudinary_uploaded": {
+          "type": "integer"
+        },
+        "upload_failed": {
+          "type": "integer"
+        }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["asset_id", "source_pdf", "page", "kind", "local_path", "url", "sha1"],
+        "properties": {
+          "asset_id": {
+            "type": "string"
+          },
+          "source_pdf": {
+            "type": "string"
+          },
+          "page": {
+            "type": "integer"
+          },
+          "kind": {
+            "enum": ["native_image", "layout_visual", "page_raster"]
+          },
+          "local_path": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "sha1": {
+            "type": "string"
+          },
+          "public_id": {
+            "type": "string"
+          },
+          "width": {
+            "type": "integer"
+          },
+          "height": {
+            "type": "integer"
+          },
+          "bbox": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 0,
+            "maxItems": 4
+          },
+          "page_width": {
+            "type": "number"
+          },
+          "page_height": {
+            "type": "number"
+          },
+          "detector": {
+            "type": "string"
+          },
+          "role_hint": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

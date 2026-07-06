@@ -1,0 +1,367 @@
+{
+  "schema_version": "banca_patterns_v1",
+  "dataset_version": "1.0.0",
+  "confidence_scale": "0-100",
+  "metadata": {
+    "created_at": "2026-07-06T00:00:00Z",
+    "updated_at": "2026-07-06T00:00:00Z",
+    "seeded_bancas": [
+      "UNICAMP",
+      "FUVEST",
+      "UERJ"
+    ],
+    "legacy_source_dir": "config/banca_patterns",
+    "coexistence_mode": "dual_read_advisory_v1",
+    "advisory_cutoffs": {
+      "automatic_candidate": 90,
+      "human_review_default": 75,
+      "abstain_below": 60
+    },
+    "notes": [
+      "Snake_case is intentional in v1 even though legacy banca pattern files use camelCase.",
+      "This dataset is additive and versioned; it does not replace config/banca_patterns/*.json in v1.",
+      "Confidence values are stored on the 0-100 scale only."
+    ]
+  },
+  "banca_patterns": {
+    "UNICAMP": {
+      "aliases": [
+        "Unicamp"
+      ],
+      "legacy_source": {
+        "path": "config/banca_patterns/unicamp.json",
+        "legacy_status": "treinado_manual",
+        "updated_at": "2026-07-05T17:35:16.278Z"
+      },
+      "coverage": {
+        "seed_origin": "real_review_memory",
+        "question_marker_count": 8,
+        "alternative_marker_count": 1,
+        "text_rule_count": 4,
+        "statement_rule_count": 2,
+        "image_rule_count": 7,
+        "layout_rule_count": 29,
+        "learned_insight_count": 20,
+        "visual_example_count": 16,
+        "crop_learning_count": 23
+      },
+      "layout_signatures": [
+        {
+          "id": "unicamp_two_column_visual",
+          "description": "Seeded from real UNICAMP review runs with recurring two-column ordering and manual crop learnings on visual questions.",
+          "predicted_layout": "two_columns",
+          "typical_columns": 2,
+          "split_position_hint": null,
+          "markers": [
+            "UNCP2026-F1-Q",
+            "questoes detectadas nas paginas",
+            "imagem(ns) ficaram sem dono seguro",
+            "Aprendido por recorte manual"
+          ],
+          "minimum_matches": 1,
+          "confidence_baseline": 74
+        }
+      ],
+      "alternative_profiles": [
+        {
+          "id": "unicamp_a_d",
+          "description": "Multiple-choice objective questions commonly expose four alternatives (A-D).",
+          "markers": [
+            "A)",
+            "B)",
+            "C)",
+            "D)",
+            "A.",
+            "B.",
+            "C.",
+            "D."
+          ],
+          "minimum_matches": 4,
+          "expected_count": 4,
+          "confidence_baseline": 86
+        },
+        {
+          "id": "unicamp_a_e_legacy",
+          "description": "Legacy fallback when alternatives appear as parenthesized A-E.",
+          "markers": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "minimum_matches": 4,
+          "expected_count": 5,
+          "confidence_baseline": 72
+        }
+      ],
+      "duplicate_keywords": [
+        "continuacao",
+        "continua na proxima pagina",
+        "questao anterior",
+        "use o mesmo grafico",
+        "retome o texto-base"
+      ],
+      "status_patterns": [
+        {
+          "id": "unicamp_auto_objective",
+          "predicted_status": "auto_valid",
+          "indicators": [
+            "A)",
+            "B)",
+            "C)",
+            "D)"
+          ],
+          "minimum_matches": 4,
+          "confidence_baseline": 84,
+          "requires_enunciado": true
+        },
+        {
+          "id": "unicamp_visual_review",
+          "predicted_status": "revisar_imagem",
+          "indicators": [
+            "figura",
+            "grafico",
+            "imagem",
+            "tabela"
+          ],
+          "minimum_matches": 1,
+          "confidence_baseline": 82,
+          "requires_tem_imagem": true
+        }
+      ],
+      "crop_learning_summary": {
+        "horizontal_padding_pt": {
+          "median": 2.4,
+          "max": 108.44
+        },
+        "vertical_padding_pt": {
+          "median": 13.27,
+          "max": 126.26
+        }
+      }
+    },
+    "FUVEST": {
+      "aliases": [
+        "Fuvest",
+        "Fundacao Universitaria para o Vestibular"
+      ],
+      "legacy_source": {
+        "path": "config/banca_patterns/fuvest.json",
+        "legacy_status": "treinamento_inicial",
+        "updated_at": "2026-07-06T00:37:30.071Z"
+      },
+      "coverage": {
+        "seed_origin": "real_review_memory",
+        "question_marker_count": 6,
+        "alternative_marker_count": 3,
+        "text_rule_count": 5,
+        "statement_rule_count": 4,
+        "image_rule_count": 6,
+        "layout_rule_count": 6,
+        "learned_insight_count": 5,
+        "visual_example_count": 5,
+        "crop_learning_count": 0
+      },
+      "layout_signatures": [
+        {
+          "id": "fuvest_two_column_braced_numbering",
+          "description": "Recent FUVEST objective pages usually read in two columns and may expose numbering like 01 or {01}, plus ##### separators in 2026 runs.",
+          "predicted_layout": "two_columns",
+          "typical_columns": 2,
+          "split_position_hint": null,
+          "markers": [
+            "{01}",
+            "#####",
+            "Observe as imagens:",
+            "Texto para as questoes de 01 a 03"
+          ],
+          "minimum_matches": 1,
+          "confidence_baseline": 91
+        }
+      ],
+      "alternative_profiles": [
+        {
+          "id": "fuvest_parenthesized_a_e",
+          "description": "Recent FUVEST objective questions use parenthesized uppercase alternatives A-E.",
+          "markers": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "minimum_matches": 4,
+          "expected_count": 5,
+          "confidence_baseline": 92
+        },
+        {
+          "id": "fuvest_legacy_lowercase",
+          "description": "Older FUVEST objective questions can use lowercase alternatives a)-e).",
+          "markers": [
+            "a)",
+            "b)",
+            "c)",
+            "d)",
+            "e)"
+          ],
+          "minimum_matches": 4,
+          "expected_count": 5,
+          "confidence_baseline": 80
+        }
+      ],
+      "duplicate_keywords": [
+        "continuacao",
+        "continua na proxima pagina",
+        "questao anterior",
+        "veja a figura anterior",
+        "mesmo texto-base"
+      ],
+      "status_patterns": [
+        {
+          "id": "fuvest_auto_objective",
+          "predicted_status": "auto_valid",
+          "indicators": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "minimum_matches": 4,
+          "confidence_baseline": 90,
+          "requires_enunciado": true
+        },
+        {
+          "id": "fuvest_visual_review",
+          "predicted_status": "revisar_imagem",
+          "indicators": [
+            "Observe as imagens:",
+            "figura",
+            "imagem",
+            "mapa"
+          ],
+          "minimum_matches": 1,
+          "confidence_baseline": 88,
+          "requires_tem_imagem": true
+        }
+      ],
+      "crop_learning_summary": {
+        "horizontal_padding_pt": {
+          "median": 0.0,
+          "max": 0.0
+        },
+        "vertical_padding_pt": {
+          "median": 0.0,
+          "max": 0.0
+        }
+      }
+    },
+    "UERJ": {
+      "aliases": [
+        "uerj2025",
+        "UERJ 2025"
+      ],
+      "legacy_source": {
+        "path": "config/banca_patterns/uerj.json",
+        "legacy_status": "treinado_manual",
+        "updated_at": "2026-07-03T23:53:26.388Z"
+      },
+      "coverage": {
+        "seed_origin": "real_review_memory",
+        "question_marker_count": 0,
+        "alternative_marker_count": 1,
+        "text_rule_count": 0,
+        "statement_rule_count": 1,
+        "image_rule_count": 0,
+        "layout_rule_count": 18,
+        "learned_insight_count": 0,
+        "visual_example_count": 16,
+        "crop_learning_count": 18
+      },
+      "layout_signatures": [
+        {
+          "id": "uerj_manual_crop_visual",
+          "description": "Seeded from manual review corrections where UERJ visual blocks needed large crop expansion; split position remains unknown in v1.",
+          "predicted_layout": "visual_heavy_unknown_split",
+          "typical_columns": 2,
+          "split_position_hint": null,
+          "markers": [
+            "UERJ2025-Q",
+            "Aprendido por recorte manual",
+            "EXAME_QUALIFICACAO"
+          ],
+          "minimum_matches": 1,
+          "confidence_baseline": 67
+        }
+      ],
+      "alternative_profiles": [
+        {
+          "id": "uerj_a_e",
+          "description": "UERJ objective questions generally expose five alternatives A-E or lowercase equivalents.",
+          "markers": [
+            "A)",
+            "B)",
+            "C)",
+            "D)",
+            "E)",
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)",
+            "(E)"
+          ],
+          "minimum_matches": 4,
+          "expected_count": 5,
+          "confidence_baseline": 82
+        }
+      ],
+      "duplicate_keywords": [
+        "continuacao",
+        "questao anterior",
+        "considere o texto anterior",
+        "use a imagem acima",
+        "veja o grafico anterior"
+      ],
+      "status_patterns": [
+        {
+          "id": "uerj_auto_objective",
+          "predicted_status": "auto_valid",
+          "indicators": [
+            "A)",
+            "B)",
+            "C)",
+            "D)",
+            "E)"
+          ],
+          "minimum_matches": 4,
+          "confidence_baseline": 80,
+          "requires_enunciado": true
+        },
+        {
+          "id": "uerj_visual_review",
+          "predicted_status": "revisar_imagem",
+          "indicators": [
+            "figura",
+            "imagem",
+            "grafico",
+            "mapa"
+          ],
+          "minimum_matches": 1,
+          "confidence_baseline": 84,
+          "requires_tem_imagem": true
+        }
+      ],
+      "crop_learning_summary": {
+        "horizontal_padding_pt": {
+          "median": 165.43,
+          "max": 309.47
+        },
+        "vertical_padding_pt": {
+          "median": 37.52,
+          "max": 267.39
+        }
+      }
+    }
+  }
+}

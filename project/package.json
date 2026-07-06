@@ -1,0 +1,39 @@
+{
+  "name": "cloudinary-csv-uploader",
+  "version": "1.0.0",
+  "description": "Atualiza um CSV separador por ponto e virgula enviando imagens ao Cloudinary.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "cli": "ts-node src/index.ts",
+    "dev": "ts-node src/server.ts",
+    "process": "ts-node src/index.ts",
+    "start": "node dist/server.js",
+    "test": "tsc && vitest run"
+  },
+  "keywords": [
+    "csv",
+    "cloudinary",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cloudinary": "^2.6.1",
+    "csv-parse": "^5.6.0",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "google-auth-library": "^10.9.0",
+    "lucide": "^1.22.0",
+    "multer": "^2.2.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^22.13.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.2",
+    "vitest": "^4.1.9"
+  }
+}

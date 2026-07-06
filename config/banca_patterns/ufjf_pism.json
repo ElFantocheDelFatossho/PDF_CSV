@@ -1,0 +1,38 @@
+{
+  "banca": "UFJF - PISM",
+  "aliases": [],
+  "status": "aprendido_automatico",
+  "questionMarkers": [
+    "Codigos extraidos nesta prova: UFJFPI2019-Q00, UFJFPI2019-Q03-DUP01, UFJFPI2019-Q03-DUP02, UFJFPI2019-Q04.",
+    "Questoes detectadas nas paginas 3, 2."
+  ],
+  "alternativeMarkers": [
+    "A prova usa alternativas A-D em pelo menos parte das questoes objetivas."
+  ],
+  "textBaseRules": [
+    "1 questao(oes) possuem texto-base/texto complementar; manter esse bloco junto da questao."
+  ],
+  "statementRules": [],
+  "imageRules": [
+    "2 questao(oes) foram detectadas com imagem.",
+    "Se uma questao tiver mais de uma imagem, agrupar tudo em uma unica imagem antes do Cloudinary.",
+    "Ignorar logos, cabecalhos, rodapes e marcas repetidas da prova."
+  ],
+  "layoutRules": [
+    "6 asset(s) ficaram sem dono seguro; exigir revisao antes de associar a questao.",
+    "Nao misturar imagem, texto-base ou alternativas de questoes vizinhas."
+  ],
+  "examples": [
+    "PDF UFJF_PISM_2019_PISM2_PROVA_16.pdf: banca revisada como UFJF - PISM; 4 questoes detectadas; 2 com imagem; 6 imagens sem dono seguro; amostras UFJFPI2019-Q00, UFJFPI2019-Q03-DUP01, UFJFPI2019-Q03-DUP02, UFJFPI2019-Q04"
+  ],
+  "learnedInsights": [
+    "Aprendi 4 questao(oes) para UFJF - PISM.",
+    "Detectei 2 questao(oes) com imagem.",
+    "Detectei 1 texto(s)-base para preservar junto das questoes.",
+    "6 imagem(ns) ficaram sem dono seguro e nao devem ser usadas por chute.",
+    "O aprendizado e opcional: revisar a banca nao bloqueia salvar ou baixar o CSV."
+  ],
+  "visualExamples": [],
+  "cropLearnings": [],
+  "updatedAt": "2026-07-06T07:32:16.350Z"
+}

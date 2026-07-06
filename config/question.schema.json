@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QuestaoMultiplaEscolha",
+  "type": "object",
+  "required": [
+    "codigo_questao",
+    "banca",
+    "aplicacao",
+    "pagina",
+    "tipo",
+    "enunciado",
+    "alternativas",
+    "hash_origem",
+    "status_validacao"
+  ],
+  "properties": {
+    "codigo_questao": {"type": "string"},
+    "banca": {"type": "string"},
+    "aplicacao": {"type": "string"},
+    "arquivo_origem": {"type": "string"},
+    "pagina": {"type": "integer", "minimum": 1},
+    "numero_original": {"type": "string"},
+    "tipo": {"type": "string", "enum": ["multipla_escolha"]},
+    "texto_complementar": {"type": "string"},
+    "tem_imagem": {"type": "boolean"},
+    "enunciado": {"type": "string"},
+    "alternativas": {
+      "type": "object",
+      "required": ["A", "B", "C", "D"],
+      "properties": {
+        "A": {"type": "string"},
+        "B": {"type": "string"},
+        "C": {"type": "string"},
+        "D": {"type": "string"},
+        "E": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "resposta_correta": {"type": "string"},
+    "imagem_url": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "alternativas_imagem": {
+      "type": "object",
+      "properties": {
+        "A": {"type": "string"},
+        "B": {"type": "string"},
+        "C": {"type": "string"},
+        "D": {"type": "string"},
+        "E": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "hash_origem": {"type": "string"},
+    "status_validacao": {
+      "type": "string",
+      "enum": [
+        "auto_valid",
+        "needs_review",
+        "invalid",
+        "bloqueio_revisao",
+        "codigo_duplicado",
+        "revisar_ia",
+        "revisar_imagem",
+        "aprovada_pre_export",
+        "aprovada_manual",
+        "pronta_para_exportacao",
+        "revisada",
+        "rejected"
+      ]
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "aprovada_pre_export",
+        "bloqueio_revisao",
+        "codigo_duplicado",
+        "revisar_imagem",
+        "revisar_ia"
+      ]
+    },
+    "taxonomia_area": {"type": "string"},
+    "taxonomia_disciplina": {"type": "string"},
+    "taxonomia_assunto": {"type": "string"},
+    "competencia": {"type": "string"},
+    "habilidade": {"type": "string"},
+    "dificuldade": {"type": "string"},
+    "tags": {"type": "string"},
+    "observacoes": {"type": "string"},
+    "bbox": {
+      "type": "array",
+      "items": {"type": "number"},
+      "minItems": 0,
+      "maxItems": 4
+    },
+    "page_width": {"type": "number"},
+    "page_height": {"type": "number"},
+    "layout_column": {"type": "integer"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF para CSV</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <img src="/theme/logo.png" alt="" class="brand-mark" />
+          <div>
+            <h1>PDF para CSV</h1>
+            <p id="pdfFileLabel">Nenhum PDF selecionado</p>
+          </div>
+        </div>
+        <div class="service-status" aria-live="polite">
+          <span class="status-pill" id="cloudinaryStatus"><i data-lucide="cloud"></i>Cloudinary</span>
+          <span class="status-pill" id="documentAiStatus"><i data-lucide="scan-text"></i>Document AI</span>
+          <span class="status-pill" id="googleStatus"><i data-lucide="sparkles"></i>Gemini</span>
+          <span class="status-pill" id="openaiStatus"><i data-lucide="brain-circuit"></i>OpenAI</span>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="panel intake-panel" aria-labelledby="pdfTitle">
+          <div class="panel-header">
+            <div>
+              <h2 id="pdfTitle">Entrada</h2>
+              <p id="stateLabel">Pronto</p>
+            </div>
+            <span class="run-pill" id="runId">Sem execução</span>
+          </div>
+
+          <label class="dropzone" id="pdfDropzone">
+            <input id="pdfInput" type="file" accept="application/pdf,.pdf" />
+            <span><i data-lucide="file-up"></i>Selecionar PDF</span>
+          </label>
+
+          <div class="options-row">
+            <label>
+              Inicio
+              <input id="startPageInput" type="number" min="1" placeholder="1" />
+            </label>
+            <label>
+              Limite
+              <input id="limitPagesInput" type="number" min="1" placeholder="Tudo" />
+            </label>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="primary-btn" id="generateBtn" disabled>
+              <i data-lucide="play"></i>
+              Gerar CSV
+            </button>
+            <button type="button" class="secondary-btn" id="reviewBtn" disabled>
+              <i data-lucide="clipboard-check"></i>
+              Conferir questoes
+            </button>
+            <button type="button" class="secondary-btn" id="patternBtn">
+              <i data-lucide="graduation-cap"></i>
+              Revisar banca
+            </button>
+            <button type="button" class="primary-btn" id="publishBtn" disabled>
+              <i data-lucide="save"></i>
+              Salvar CSV
+            </button>
+            <button type="button" class="secondary-btn" id="downloadBtn" disabled>
+              <i data-lucide="download"></i>
+              Baixar CSV
+            </button>
+          </div>
+
+          <div class="workflow-guide" aria-live="polite">
+            <p id="workflowHint">Fluxo: selecione um PDF para comecar.</p>
+            <div class="workflow-steps">
+              <span class="workflow-step" data-workflow-step="selected">1. Selecionar PDF</span>
+              <span class="workflow-step" data-workflow-step="running">2. Gerar extracao</span>
+              <span class="workflow-step" data-workflow-step="review">3. Conferir questoes</span>
+              <span class="workflow-step" data-workflow-step="pattern">4. Revisar banca</span>
+              <span class="workflow-step" data-workflow-step="publish">5. Salvar CSV</span>
+            </div>
+          </div>
+
+          <div class="progress-shell" aria-live="polite">
+            <div class="progress-meta">
+              <span id="progressLabel">0%</span>
+              <span id="phaseLabel">Aguardando</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+
+          <dl class="metrics">
+            <div>
+              <dt>Questoes</dt>
+              <dd id="questionsMetric">0</dd>
+            </div>
+            <div>
+              <dt>Assoc./Assets</dt>
+              <dd id="assetsMetric">0</dd>
+            </div>
+            <div>
+              <dt>CSV cru</dt>
+              <dd id="uploadsMetric">0</dd>
+            </div>
+          </dl>
+
+          <div class="output-block">
+            <div class="output-title">
+            <span>Previa da saida</span>
+              <span id="csvState">Aguardando</span>
+            </div>
+            <pre id="csvPreview"></pre>
+          </div>
+
+          <div class="review-panel" id="reviewPanel" hidden>
+            <div class="output-title">
+              <span>Revisao antes de salvar</span>
+              <div class="review-title-actions">
+                <button type="button" class="mini-btn compact" id="reviewCheckAllBtn" disabled>
+                  <i data-lucide="check-check"></i>
+                  Todas certas
+                </button>
+                <span id="reviewState">Aguardando</span>
+              </div>
+            </div>
+            <div class="review-summary" id="reviewSummary"></div>
+            <div class="page-review-panel" id="pageReviewPanel" hidden>
+              <div class="csv-sheet-title page-review-title">
+                <span>Conferencia por pagina</span>
+                <div class="page-review-controls">
+                  <select id="pageReviewSelect" aria-label="Pagina para conferencia"></select>
+                  <select id="pageReviewTargetSelect" aria-label="Questao destino do recorte"></select>
+                  <button type="button" class="mini-btn compact" id="pageReviewAddImageBtn" disabled>
+                    <i data-lucide="image-plus"></i>
+                    Recorte
+                  </button>
+                  <span id="pageReviewState">Aguardando</span>
+                </div>
+              </div>
+              <div class="page-review-layout">
+                <div class="page-review-stage" id="pageReviewStage">
+                  <div class="page-review-canvas">
+                    <img id="pageReviewImage" alt="">
+                    <div class="page-review-overlay" id="pageReviewOverlay"></div>
+                  </div>
+                </div>
+                <div class="page-review-list" id="pageReviewList"></div>
+              </div>
+            </div>
+            <div class="csv-sheet-panel" id="csvSheetPanel">
+              <div class="csv-sheet-title">
+                <span>Planilha CSV</span>
+                <span id="csvSheetState">Aguardando</span>
+              </div>
+              <div class="csv-sheet-wrap">
+                <table class="csv-sheet" id="csvSheet"></table>
+              </div>
+            </div>
+            <div class="review-grid" id="reviewGrid"></div>
+          </div>
+        </section>
+
+        <aside class="panel observability-panel" aria-labelledby="logTitle">
+          <div class="panel-header">
+            <div>
+              <h2 id="logTitle">Registro</h2>
+              <p id="activitySubtitle">Sem atividade</p>
+            </div>
+            <i data-lucide="radio-tower" class="panel-icon"></i>
+          </div>
+
+          <div class="api-grid">
+            <div class="api-tile">
+              <span>Python</span>
+              <strong id="pythonState">idle</strong>
+            </div>
+            <div class="api-tile">
+              <span>Cloudinary</span>
+              <strong id="cloudinaryState">check</strong>
+            </div>
+            <div class="api-tile">
+              <span>Document AI</span>
+              <strong id="documentAiState">check</strong>
+            </div>
+            <div class="api-tile">
+              <span>Gemini</span>
+              <strong id="googleState">check</strong>
+            </div>
+            <div class="api-tile">
+              <span>OpenAI</span>
+              <strong id="openaiState">check</strong>
+            </div>
+          </div>
+
+          <ul id="eventLog" class="event-log"></ul>
+        </aside>
+      </main>
+    </div>
+
+    <div class="crop-modal" id="cropModal" hidden>
+      <div class="crop-dialog" role="dialog" aria-modal="true" aria-labelledby="cropTitle">
+        <div class="crop-header">
+          <div>
+            <h2 id="cropTitle">Editar corte</h2>
+            <p id="cropSubtitle">Ajuste o retangulo antes de salvar</p>
+          </div>
+          <button type="button" class="icon-btn" id="cropCloseBtn" aria-label="Fechar">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+
+        <div class="crop-toolbar">
+          <button type="button" class="secondary-btn" id="cropGrowBtn">
+            <i data-lucide="maximize-2"></i>
+            Aumentar margem
+          </button>
+          <button type="button" class="secondary-btn" id="cropShrinkBtn">
+            <i data-lucide="minimize-2"></i>
+            Reduzir margem
+          </button>
+          <button type="button" class="secondary-btn" id="cropResetBtn">
+            <i data-lucide="rotate-ccw"></i>
+            Resetar
+          </button>
+        </div>
+
+        <div class="crop-stage-shell">
+          <div class="crop-stage" id="cropStage">
+            <img id="cropPageImage" alt="" />
+            <div class="crop-box" id="cropBox">
+              <span data-handle="nw"></span>
+              <span data-handle="n"></span>
+              <span data-handle="ne"></span>
+              <span data-handle="e"></span>
+              <span data-handle="se"></span>
+              <span data-handle="s"></span>
+              <span data-handle="sw"></span>
+              <span data-handle="w"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="crop-footer">
+          <p id="cropMeta">Sem corte selecionado</p>
+          <div class="crop-actions">
+            <label class="learn-toggle">
+              <input id="cropLearnInput" type="checkbox" checked />
+              <span>Aprender com este corte</span>
+            </label>
+            <button type="button" class="danger-btn" id="cropRemoveImageBtn">
+              <i data-lucide="image-off"></i>
+              Remover imagem
+            </button>
+            <button type="button" class="secondary-btn" id="cropCancelBtn">Cancelar</button>
+            <button type="button" class="primary-btn" id="cropSaveBtn">
+              <i data-lucide="save"></i>
+              Salvar novo corte
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="question-modal" id="questionModal" hidden>
+      <div class="question-dialog" role="dialog" aria-modal="true" aria-labelledby="questionTitle">
+        <div class="crop-header">
+          <div>
+            <h2 id="questionTitle">Editar questao</h2>
+            <p id="questionSubtitle">Questao</p>
+          </div>
+          <button type="button" class="icon-btn" id="questionCloseBtn" aria-label="Fechar">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+
+        <div class="question-body">
+          <div class="question-csv">
+            <span>Linha CSV</span>
+            <pre id="questionCsvLine"></pre>
+          </div>
+
+          <p class="question-taxonomy-hint" id="questionTaxonomyHint">
+            Taxonomia real: carregando fonte oficial.
+          </p>
+
+          <label>
+            Enunciado
+            <textarea id="questionEnunciado" rows="5"></textarea>
+          </label>
+          <label>
+            Texto complementar
+            <textarea id="questionTextoComplementar" rows="4"></textarea>
+          </label>
+
+          <div class="question-alt-grid">
+            <label>A <textarea id="questionAltA" rows="2"></textarea></label>
+            <label>B <textarea id="questionAltB" rows="2"></textarea></label>
+            <label>C <textarea id="questionAltC" rows="2"></textarea></label>
+            <label>D <textarea id="questionAltD" rows="2"></textarea></label>
+            <label>E <textarea id="questionAltE" rows="2"></textarea></label>
+          </div>
+
+          <div class="question-meta-grid">
+            <label>
+              Resposta
+              <select id="questionResposta">
+                <option value=""></option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+              </select>
+            </label>
+            <label>
+              Dificuldade
+              <input id="questionDificuldade" type="text" />
+            </label>
+          </div>
+
+          <div class="question-taxonomy-grid">
+            <label>
+              Categoria
+              <select id="questionCategoria"></select>
+            </label>
+            <label>
+              Subcategoria
+              <select id="questionSubcategoria"></select>
+            </label>
+            <label>
+              Assunto
+              <select id="questionAssunto"></select>
+            </label>
+            <label>
+              Competencia
+              <select id="questionCompetencia"></select>
+            </label>
+            <label>
+              Habilidade
+              <select id="questionHabilidade"></select>
+            </label>
+          </div>
+
+          <label>
+          Resolucao
+          <textarea id="questionResolucao" rows="5"></textarea>
+          </label>
+        </div>
+
+        <div class="crop-footer">
+          <p>Edicao aplicada ao CSV desta execucao.</p>
+          <div class="crop-actions">
+            <button type="button" class="secondary-btn" id="questionAddImageBtn">
+              <i data-lucide="image-plus"></i>
+              Adicionar imagem
+            </button>
+            <button type="button" class="secondary-btn" id="questionCancelBtn">Cancelar</button>
+            <button type="button" class="primary-btn" id="questionSaveBtn">
+              <i data-lucide="save"></i>
+              Salvar questao
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pattern-modal" id="patternModal" hidden>
+      <div class="pattern-dialog" role="dialog" aria-modal="true" aria-labelledby="patternTitle">
+        <div class="crop-header">
+          <div>
+            <h2 id="patternTitle">Revisar banca</h2>
+            <p id="patternSubtitle">Sem banca carregada</p>
+          </div>
+          <button type="button" class="icon-btn" id="patternCloseBtn" aria-label="Fechar">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+
+        <div class="pattern-body">
+          <div class="pattern-load-row">
+            <label>
+              Banca
+              <select id="patternBancaInput"></select>
+            </label>
+            <button type="button" class="secondary-btn" id="patternLoadBtn">
+              <i data-lucide="refresh-cw"></i>
+              Relembrar
+            </button>
+          </div>
+
+          <label>
+            Nomes no arquivo
+            <input id="patternAliasesInput" type="text" placeholder="FUVEST2024, FUVEST2026, nome alternativo da banca" />
+          </label>
+
+          <label>
+            O que aprendeu
+            <textarea id="patternInsights" rows="5"></textarea>
+          </label>
+
+          <div class="pattern-visual-trainer">
+            <div class="output-title">
+              <span>Adicionar imagens ao treino</span>
+              <span id="patternVisualCount">0</span>
+            </div>
+            <div class="pattern-upload-row">
+              <label>
+                Tipo
+                <select id="patternImageRole">
+                  <option value="numero_questao">Numero da questao</option>
+                  <option value="texto_complementar">Texto complementar</option>
+                  <option value="imagem_cloudinary">Imagem para Cloudinary</option>
+                  <option value="enunciado">Enunciado</option>
+                  <option value="alternativas">Alternativas</option>
+                  <option value="separador">Separador</option>
+                  <option value="ignorar">Ignorar</option>
+                </select>
+              </label>
+              <label>
+                Nome
+                <input id="patternImageLabel" type="text" placeholder="FUVEST 2024 Q01" />
+              </label>
+              <label>
+                Memoria
+                <input id="patternImageNotes" type="text" placeholder="O que esta imagem ensina" />
+              </label>
+              <label class="file-picker">
+                <input id="patternImageInput" type="file" accept="image/png,image/jpeg,image/webp,image/gif" />
+                <span><i data-lucide="image-plus"></i>Escolher imagem</span>
+              </label>
+              <button type="button" class="secondary-btn" id="patternImageAddBtn">
+                <i data-lucide="plus"></i>
+                Adicionar
+              </button>
+            </div>
+            <div class="pattern-visual-list" id="patternVisualList"></div>
+          </div>
+
+          <div class="pattern-grid">
+            <label>
+              Numero da questao
+              <textarea id="patternQuestionMarkers" rows="4"></textarea>
+            </label>
+            <label>
+              Alternativas
+              <textarea id="patternAlternativeMarkers" rows="4"></textarea>
+            </label>
+            <label>
+              Texto-base
+              <textarea id="patternTextBaseRules" rows="4"></textarea>
+            </label>
+            <label>
+              Enunciado
+              <textarea id="patternStatementRules" rows="4"></textarea>
+            </label>
+            <label>
+              Imagens
+              <textarea id="patternImageRules" rows="4"></textarea>
+            </label>
+            <label>
+              Layout
+              <textarea id="patternLayoutRules" rows="4"></textarea>
+            </label>
+          </div>
+
+          <label>
+            Exemplos
+            <textarea id="patternExamples" rows="4"></textarea>
+          </label>
+
+        </div>
+
+        <div class="crop-footer">
+          <p id="patternMeta">Uma regra por linha.</p>
+          <div class="crop-actions">
+            <button type="button" class="secondary-btn" id="patternCancelBtn">Cancelar</button>
+            <button type="button" class="secondary-btn" id="patternSaveJobBtn">
+              <i data-lucide="book-check"></i>
+              Salvar PDF na memoria
+            </button>
+            <button type="button" class="primary-btn" id="patternSaveBtn">
+              <i data-lucide="save"></i>
+              Salvar padrao
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="/vendor/lucide/lucide.min.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
